@@ -8,7 +8,7 @@ Notes:
 1. We are currently using the 2.5.2 release on production server.
 2. It is possible to use release 2.8.0,  
 3. ProcessMaker server is not relocatable (i.e. it is not possible to install it in a sub-folder of the web server for example: "http://my.server.com/processmaker/...", it must be in a root folder by itself like explained in the wiki). 
-4. ProcessMaker server and GLPI server must share the same mySQL instance (there currently some SQL requests that use this to perform some SELECT cross databases)
+4. ProcessMaker server and GLPI server must share the same mySQL instance (there are currently some SQL requests that use this to perform some SELECT cross databases)
  
 ## Steps to install:
 
