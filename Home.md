@@ -1,4 +1,4 @@
-# Welcome to the processmaker wiki!
+# Welcome to the processmaker plugin wiki
 
 In this wiki you should find all neccessary information to run the processmaker plugin. If not, then don't hesitate to post to the forum: http://www.glpi-project.org/forum/ or to this site
 
