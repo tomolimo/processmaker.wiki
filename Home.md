@@ -1,6 +1,6 @@
 # Welcome to the processmaker plugin wiki
 
-In this wiki you should find all neccessary information to run the processmaker plugin. If not, then don't hesitate to post a new issue: https://github.com/tomolimo/processmaker/issues or to this site
+In this wiki you should find all necessary information to run the processmaker plugin. If not, then don't hesitate to post a new issue: https://github.com/tomolimo/processmaker/issues
 
 1. [[Introduction]]
 2. [[ProcessMaker Server Installation]]
