@@ -1,3 +1,6 @@
+# This wiki is under construction refer to https://forge.glpi-project.org/projects/processmaker/wiki/Wiki  
+
+
 # Welcome to the processmaker plugin wiki
 
 In this wiki you should find all necessary information to run the processmaker plugin. If not, then don't hesitate to post a new issue: https://github.com/tomolimo/processmaker/issues
