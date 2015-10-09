@@ -1,5 +1,3 @@
-# Introduction
-
 This plugin is dedicated to provide a process management linked to tickets. This goal is achieved using ProcessMaker(URL: http://www.processmaker.com/). ProcessMaker will provide Process design and Workflow execution.
 This plugin is the glue between GLPI and ProcessMaker.
 
