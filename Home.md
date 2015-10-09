@@ -1,4 +1,4 @@
-# This wiki is under construction refer to https://forge.glpi-project.org/projects/processmaker/wiki/Wiki  
+# This wiki is under construction, it will be the new version of the former wiki here: https://forge.glpi-project.org/projects/processmaker/wiki/Wiki
 
 
 # Welcome to the processmaker plugin wiki
