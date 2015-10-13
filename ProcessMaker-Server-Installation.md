@@ -12,8 +12,8 @@ Notes:
  
 ## Instruction to install:
 
-1. ProcessMaker on Linux: http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Generic_Installation
-2. ProcessMaker on Windows/Apache: http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Windows_Installation
+1. ProcessMaker on Linux: [ProcessMaker Linux Installation](http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Generic_Installation)
+2. ProcessMaker on Windows/Apache: [ProcessMaker Windows/Apache Installation](http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Windows_Installation)
 3. [[ProcessMaker on Windows/IIS]]
 4. [[Post-installation instruction]]
 
