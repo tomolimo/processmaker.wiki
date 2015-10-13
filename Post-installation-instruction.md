@@ -2,9 +2,10 @@
 
 As integration of ProcessMaker into GLPI is based on iFrames, we need to set some configuration in authorize iFrame cross domain JavaScripts calls. See explanations here: <http://madskristensen.net/post/iframe-cross-domain-javascript-calls>.
 
+Note: below, DOMAIN_NAME must be replaced by your own domain (ex: if GLPI server name is glpi.domain.com and ProcessMaker server is pm.domain.com, then set DOMAIN_NAME as 'domain.com').
 To do this wee need to:
 
-1. Set HTTP Response header to both sites to 'Access-Control-Allow-Origin=DOMAIN_NAME'. DOMAIN_NAME must be replaced by your own domain (ex: if GLPI server name is glpi.domain.com and ProcessMaker server is pm.domain.com, then set DOMAIN_NAME as 'domain.com').
+1. Set HTTP Response header to both sites to 'Access-Control-Allow-Origin=DOMAIN_NAME'.
 1. Configure outbound rewrite rules to GLPI web site 
 1. Configure outbound rewrite rules to ProcessMaker web site.  
 
