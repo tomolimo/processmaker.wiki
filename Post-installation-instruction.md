@@ -63,3 +63,5 @@ And ProcessMaker web.config:
         &lt;/rewrite>
     &lt;/system.webServer>
 &lt;/configuration></pre>
+
+[[Next post installations steps]]
