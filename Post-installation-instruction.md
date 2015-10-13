@@ -1,9 +1,20 @@
 **This section gives mandatory configuration steps to be able to use ProcessMaker with GLPI via the plugin.**
 
-1. Configure outbound rewrite rules to GLPI web site and ProcessMaker web site.  
+As integration of ProcessMaker into GLPI is based on iFrames, we need to set some configuration in authorize iFrame cross domain JavaScripts calls. See explanations here: <http://madskristensen.net/post/iframe-cross-domain-javascript-calls>.
 
-You need to add outbound rewrite rule in order to permit execution of some Cross Reference Javascript calls when running ProcessMaker inside an iFrame from a ticket. You'll have to replace the DOMAIN_NAME by your own domain. See GLPI web.config:
-<pre>&lt;outboundRules>
+To do this wee need to:
+
+1. Set HTTP Response header to both sites to 'Access-Control-Allow-Origin=DOMAIN_NAME'. DOMAIN_NAME must be replaced by your own domain (ex: if GLPI server name is glpi.domain.com and ProcessMaker server is pm.domain.com, then set DOMAIN_NAME as 'domain.com').
+1. Configure outbound rewrite rules to GLPI web site 
+1. Configure outbound rewrite rules to ProcessMaker web site.  
+
+GLPI web.config file sample:
+
+<pre>&lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;configuration>
+    &lt;system.webServer>
+        &lt;rewrite>
+	&lt;outboundRules>
                 &lt;rule name="Add js document.domain when head" preCondition="isHTML" enabled="true" patternSyntax="ExactMatch" stopProcessing="false">
                     &lt;match filterByTags="None" pattern="&lt;head>" />
                     &lt;conditions logicalGrouping="MatchAll" trackAllCaptures="true" />
@@ -19,17 +30,26 @@ You need to add outbound rewrite rule in order to permit execution of some Cross
                         &lt;add input="{RESPONSE_CONTENT_TYPE}" pattern="^text/html" />
                     &lt;/preCondition>
                 &lt;/preConditions>
-                &lt;customTags>
-               &lt;/customTags>
-&lt;/outboundRules></pre>
+            &lt;/outboundRules>				
+        &lt;/rewrite>
+    &lt;/system.webServer>
+&lt;/configuration></pre>
 
 And ProcessMaker web.config:
-<pre>&lt;outboundRules>
+<pre>&lt;?xml version="1.0" encoding="UTF-8"?>
+&lt;configuration>
+    &lt;system.webServer>
+        &lt;rewrite>
+            &lt;rules>
+                &lt;rule name="ProcessMaker Rule" stopProcessing="true">
+                   &lt;match url="^.*/(.*)$" ignoreCase="true" />
+                    &lt;action type="Rewrite" url="app.php" />
+                &lt;/rule>
+            &lt;/rules>
+	&lt;outboundRules>
                 &lt;rule name="add document.domain to script tags" preCondition="isHTML and referrer is not pm" enabled="true" patternSyntax="ECMAScript" stopProcessing="true">
                     &lt;match filterByTags="None" pattern="&lt;script" />
                     &lt;action type="Rewrite" value="&lt;script type='text/javascript'>document.domain='DOMAIN_NAME';&lt;/script>&lt;script" />
-                    &lt;conditions>
-                    &lt;/conditions>
                 &lt;/rule>
                 &lt;preConditions>
                     &lt;preCondition name="isHTML and referrer is not pm">
@@ -38,4 +58,7 @@ And ProcessMaker web.config:
                         &lt;add input="{HTTP_X_ORIGINAL_URL}" pattern="^/sys[^/]+/[^/]+/[^/]+/designer\?prj_uid=([0-9a-f]*)$" negate="true" />
                     &lt;/preCondition>
                 &lt;/preConditions>
-            &lt;/outboundRules></pre>
+            &lt;/outboundRules>
+        &lt;/rewrite>
+    &lt;/system.webServer>
+&lt;/configuration></pre>
