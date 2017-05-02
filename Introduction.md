@@ -5,7 +5,7 @@ This plugin is the glue between GLPI and ProcessMaker.
 As a test example, you may use 'Credit Card application' process which is available to download from ProcessMaker web site.
 
  
-**BEWARE: that you need to have an installed and running ProcessMaker instance to be able to use it with GLPI. Please see the [[ProcessMaker Server Installation]] section to be sure that it will be done in the right way.**
+**BEWARE: that you need to have an installed and running ProcessMaker server instance to be able to use it with GLPI. Please see the [[ProcessMaker Server Installation]] section to be sure that it will be done in the right way.**
 
 Ticket example:
 
