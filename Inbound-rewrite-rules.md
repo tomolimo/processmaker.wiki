@@ -1,8 +1,6 @@
-**This section gives mandatory configuration steps to be able to use ProcessMaker with GLPI via the plugin.**
+**This section describes the Inbound rewrite rules.**
 
-## Inbound rewrite rules
-
-Rewrite Module must be already installed. 
+Rewrite Module must already be installed. 
 ### For Apache
 The following lines of the configuration file must be modified:
 
@@ -30,6 +28,4 @@ Into
       </rule>
 
 
-## [Setting up of ProcessMaker server](http://wiki.processmaker.com/3.0/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker)
 
-[[Next post installations steps]]
