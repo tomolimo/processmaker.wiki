@@ -9,4 +9,4 @@ As a test example, you may use 'Credit Card application' process which is availa
 
 Ticket example:
 
-![Ticket Example](https://raw.githubusercontent.com/tomolimo/processmaker/master/wiki/Ticket%20sample.png)
+![Ticket Example](https://raw.githubusercontent.com/tomolimo/processmaker/master/wiki/images/Ticket%20sample.png)
