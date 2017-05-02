@@ -9,7 +9,7 @@ Notes:
 1. We are currently using the [3.0.1.8-RE-1.2 release](https://github.com/tomolimo/processmaker-server/releases/tag/3.0.1.8.RE.1.2) on our production server. This version is based on the Community Edition v3.0.1.8.
 1. ProcessMaker server is not relocatable, i.e. it is not possible to install it in a sub-folder of a web server (for example: "http://my.server.com/processmaker/..."), it must be in a root folder by itself, like explained in the wiki (you may use a virtual host). 
 1. ProcessMaker server and GLPI server may share the same mySQL instance, but it's not mandatory.
-1. Notes regarding [[PHP and mySQL compatibility]]
+1. Notes regarding [[PHP and MySQL compatibility]]
  
 ## Instruction to install:
 
