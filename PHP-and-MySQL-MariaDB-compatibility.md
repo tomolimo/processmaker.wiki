@@ -14,4 +14,4 @@
 * Currently not tested with it, but I'll be happy to receive your own test results.
 
 ## ProcessMaker System Configuration screen copy
-[[images/system information.png]]
+[[images/System information.png]]
