@@ -14,8 +14,10 @@ Notes:
 
 1. Download the ProcessMaker server from [here](http://github.com/tomolimo/processmaker-server/releases/latest)
 1. Extract in the folder you want (usually one that can access your web server).
-1. Configure on [Apache 2.2](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.2)
-1. Configure on [Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4)
-1. Configure on [[IIS]]
-1. [[Post-installation instruction]]
+1. Configure virtual host on [Apache 2.2](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.2)
+1. Configure virtual host on [Apache 2.4](http://wiki.processmaker.com/3.0/ProcessMaker_CentOS_RHEL_Installation#VirtualHost_in_Apache_2.4)
+1. Configure virtual host on [[IIS]]
+1. Set of [[Inbound rewrite rules]]
+1. [Setting up of ProcessMaker server](http://wiki.processmaker.com/3.0/Windows_Manual_Installation#Step_6:_Setting_up_ProcessMaker)
 
+[[Next post installations steps]]
