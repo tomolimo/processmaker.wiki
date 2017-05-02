@@ -1,19 +1,24 @@
 This section provides all information needed to install the ProcessMaker server the right way to be able to use it with the plugin and GLPI.
 
-We are going to use the community edition of ProcessMaker: http://www.processmaker.com/community-support
-We are also doing a lot of references to the wiki: http://wiki.processmaker.com/2.8/Community%20Edition
+We are using a modified version of the [ProcessMaker Community Edition](http://www.processmaker.com/community-support) which you can download from this [github repository](http://github.com/tomolimo/processmaker-server/releases/latest).
+
+We are also doing a lot of references to the [ProcessMaker Wiki](http://wiki.processmaker.com/index.php/ProcessMakerDocumentation3_0).
 
 Notes:
  
-1. We are currently using the 2.5.2 release on production server.
-2. It is possible to use release 2.8.0,  
-3. ProcessMaker server is not relocatable (i.e. it is not possible to install it in a sub-folder of the web server for example: "http://my.server.com/processmaker/...", it must be in a root folder by itself like explained in the wiki). 
-4. ProcessMaker server and GLPI server must share the same mySQL instance (there are currently some SQL requests that use this to perform some SELECT cross databases)
+1. We are currently using the [3.0.1.8-RE-1.2 release](https://github.com/tomolimo/processmaker-server/releases/tag/3.0.1.8.RE.1.2) on our production server.
+1. ProcessMaker server is not relocatable, i.e. it is not possible to install it in a sub-folder of a web server (for example: "http://my.server.com/processmaker/..."), it must be in a root folder by itself, like explained in the wiki (you may use a virtual host). 
+1. ProcessMaker server and GLPI server may share the same mySQL instance, but it's not mandatory.
  
 ## Instruction to install:
 
-1. ProcessMaker on Linux: [ProcessMaker Linux Installation](http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Generic_Installation)
-2. ProcessMaker on Windows/Apache: [ProcessMaker Windows/Apache Installation](http://wiki.processmaker.com/index.php/3.0/ProcessMaker_Windows_Installation)
+1. Download the ProcessMaker server from [here](http://github.com/tomolimo/processmaker-server/releases/latest)
+1. Extract in the folder you want (usually one that can access your web server).
+1. Configure on [[Apache 2.2]]
+1. Configure on [[Apache 2.4]]
+1. Configure on [[Nginx]]
+1. Configure on [[IIS]]
+
 3. [[ProcessMaker on Windows/IIS]]
 4. [[Post-installation instruction]]
 
