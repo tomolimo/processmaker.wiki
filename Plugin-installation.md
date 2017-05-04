@@ -1,4 +1,4 @@
 Download the last release
-Extract to GLPI/plugins
-Go to GLPI / Setup / Plugins
-Install processmaker and Enable it
+1. Extract to GLPI/plugins
+2. Go to GLPI / Setup / Plugins
+3. Install processmaker and Enable it
