@@ -6,7 +6,7 @@ And to be read before using PM plugin: <http://wiki.processmaker.com/index.php/P
 1. **Process**: is the definition of a business workflow (=BPMN, see: [Business Process Model and Notation]( https://en.wikipedia.org/wiki/Business_process_model_and_notation).
 1. **Case**: is an instance of a Process. This instance is mapped to a GLPI ticket. That's the role of the PM plugin.
 1. **Tasks**: these are the process tasks. these are mapped to ticket tasks (one to one). Consequently, the notifications are the one of the ticket tasks, and as these tasks are scheduled, they will appear on the people planning. One task can be assigned to a person or to a group. When assigned to a group, the task is 'to be claimed'(= someone should claim for it to be assigned to it before executing it).
-1. **Dynaforms**: these are the forms used in PM server.
+1. **Dynaforms**: these are the forms used in PM server. See [dynaforms](http://wiki.processmaker.com/3.0/Dynaforms)
 1. **Case variables**: these are the variables used in a case. These variables can be read/write by the PM plugin. See [case variables](http://wiki.processmaker.com/3.0/Variables)
 1. GLPI is the pilot (or the driver, or the master) of the processes. In current plugin state, the ProcessMaker server scheduled tasks can't be used in the processes.
 1. PM server is then a slave: the 'cases' can't evolve by themselves. Only users assigned to a PM task can run a case and make it evolve in a ticket.
