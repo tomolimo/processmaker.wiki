@@ -10,3 +10,6 @@ In this wiki you should find all necessary information to run the processmaker p
 1. [[Plugin installation]]
 1. [[Plugin configuration]]
 1. [[Concept]]
+1. [[Tutorial]
+1. [[Case Variables]]
+1. [[Advance Technics]]
