@@ -18,4 +18,15 @@ And to be read before using PM plugin: <http://wiki.processmaker.com/index.php/P
 1. Notificatons are managed by the task notifications in GLPI, then no notifications are managed by the plugin.
 1. Process Design the wiki si very good to: <http://wiki.processmaker.com/3.0/Processes>
 
-
+## Workflow execution
+### Case => is an running instance of a process. A case is embedded into a Ticket and viewed in a dedicated Ticket tab (called 'Process - Case'). One and only one case can be linked to a ticket.
+* A new case (for an activated process) can be started at any time for a ticket.
+* At creation, status of the newly created case is 'DRAFT': when in this status, a case can be deleted by anybody.
+* Running status of a case is 'TO_DO': in this status, a case can only be 'CANCELLED' (or 'COMPLETED' when finished), or deleted if the GLPI user is assigned to current task **and** the profile has been authorized to delete cases.
+* Completed (= finished) case status is 'COMPLETED'
+### Task => Tasks from a running cases are mapped to Ticket Tasks. They are dynamically added to the Ticket during the running of the case.
+* When a new PM task is activated (or routed), then a new task is created in the ticket. Assigned technician to the Ticket Task is set accordingly to the assignee in PM process definition (or group).
+* When a PM task is finished, then the mapped ticket task is set as done. start and end date are set accordingly.
+* When a PM task is re-assigned, then the Ticket Task is re-assigned to the new technician.
+* When a task is 'to be claimed' (= it has been assigned to a group) then as soon as someone in this group claims the task, it is assigned to this user.
+* If GLPI notifications are enabled for Ticket Tasks, then notifications for Task Events are going to be sent.
