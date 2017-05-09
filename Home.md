@@ -7,5 +7,6 @@ In this wiki you should find all necessary information to run the processmaker p
 1. [[Introduction]]
 1. [ProcessMaker Server Installation](https://github.com/tomolimo/processmaker-server/wiki)
 1. [[Concept]]
+1. [[Requirements]]
 1. [[Plugin installation]]
 1. [[Plugin configuration]]
