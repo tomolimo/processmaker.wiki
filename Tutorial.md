@@ -6,13 +6,18 @@ Let's have a first tutorial with a very basic sample.
 [[images/process-sample-1-1.png]]    
 1. Go to GLPI in the Process List, and "Synchronize Process List", you should be able to see the newly created process, Edit it, and go to 'Task List', and click on 'Synchronize Task list', and then you should be able to see the newly created task:    
 [[images/process-sample-1-2.png]]    
+1. Define the authorizations for this process: 'root entity' - 'super-admin' - 'R'
+1. Activate this process
 1. Let's create some 'Variables' in the PM:    
 [[images/process-sample-1-3.png]]
 1. Let's create a dynaform using these variables:    
 [[images/process-sample-1-4.png]]    
 1. Note that 'Submit' button **must** have its id='btnGLPISendRequest', if you want that GLPI plugin will be able to detect end of task.    
 [[images/process-sample-1-5.png]]    
-1. define assignment rules for this task (select the GLPI user you want to use for the test):    
+1. Define assignment rules for this task (select the GLPI user you want to use for the test). This cannot be done if you have not defined the "Automatic action - pmusers" see [[Automatic actions]]    
+1. Add the newly created dynaform to the 'Task 1' in the 'Steps' menu of the task.
+1. Go to an existing ticket, go to 'Process - Case' tab and pull-down the dropdown list: you should be able to select the 'Test 1' process. Then press Start:    
+[[images/process-sample-1-6.png]]    
 
 
 
