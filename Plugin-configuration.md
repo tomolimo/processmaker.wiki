@@ -1,5 +1,5 @@
 ## Setup > General > Processmaker:
-[[images/PM-GLPI - Setup.png]]
+[[images/2015-06-17 15_27_10-GLPI - Setup.png]]
 
 ### PM server setup
 
