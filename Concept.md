@@ -1,6 +1,3 @@
-# PM (ProcessMaker) Plugin Concept
-
-
 You'll find a good documentation about ProcessMaker Server: <http://wiki.processmaker.com/index.php/ProcessMakerDocumentation3_0>
 And to be read before using PM plugin: <http://wiki.processmaker.com/index.php/ProcessMakerDocumentation3_0#qt-test_quicktabs-ui-tabs2>
 
