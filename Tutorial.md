@@ -8,7 +8,7 @@ Let's have a first tutorial with a very basic sample.
 [[images/process-sample-1-2.png]]    
 1. Define the authorizations for this process: 'root entity' - 'super-admin' - 'R'
 1. Activate this process
-1. Let's create some 'Variables' in the PM:    
+1. Let's create some 'Variables' in PM server:    
 [[images/process-sample-1-3.png]]
 1. Let's create a dynaform using these variables:    
 [[images/process-sample-1-4.png]]    
