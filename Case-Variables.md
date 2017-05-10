@@ -1,20 +1,31 @@
 ## Case Variables
 
-=> some case variables are automatically injected into the case by the plugin. At ticket creation and updates.
-* GLPI_ITEM_CAN_BE_SOLVED => is a boolean variable that can be used to inform GLPI that the ticket hosting the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status.
-* GLPI_TICKET_ID => is the Ticket ID
-* GLPI_ITEM_TYPE => is the type of the object that hosts the case (i.e. Ticket, or Problem, or else)
-* GLPI_TICKET_REQUESTER_GLPI_ID => is the GLPI ID of the requester of the Ticket
-* GLPI_TICKET_REQUESTER_PM_ID => is the ProcessMaker UID of the requester of the Ticket
-* GLPI_TICKET_TITLE => is the Ticket title (=name) field
-* GLPI_TICKET_DESCRIPTION => is the Ticket description (=content) field
-* GLPI_TICKET_DUE_DATE => is the Ticket Due Date
-* GLPI_TICKET_URGENCY => is the Ticket Urgency field
-* GLPI_ITEM_IMPACT = is the Ticket Impact field
-* GLPI_ITEM_PRIORITY => is the Ticket Priority field
-* GLPI_TICKET_GLOBAL_VALIDATION => is the Ticket global validation field (contains: 'none', 'waiting', 'accepted', rejected')
-* GLPI_TICKET_TECHNICIAN_GLPI_ID => is the GLPI ID of the assigned technician of the Ticket
-* GLPI_TICKET_TECHNICIAN_PM_ID => is the ProcessMaker UID of the assigned technician of the Ticket
+=> some case variables are automatically injected into the case by the plugin. At ticket creation and updates. They can be used in the running case to get info from GLPI or to give back some info to GLPI.
+
+|Variable Name|Description|R/W|Events|Values|
+|-|-|-|-|-|
+|GLPI_ITEM_CAN_BE_SOLVED|is a boolean variable that can be used to inform GLPI that the ticket hosting the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Write|3|0 or 1|
+|GLPI_TICKET_ID|is the Ticket ID|Read|1|a number
+|GLPI_ITEM_TYPE|is the type of the object that hosts the case|Read|1|'Ticket' (in future will contain 'Problem' and 'Change')|
+|GLPI_TICKET_REQUESTER_GLPI_ID|is the GLPI ID of the requester of the Ticket|Read|1|a number|
+|GLPI_TICKET_REQUESTER_PM_ID|is the ProcessMaker UID of the requester of the Ticket|Read|1|a string|
+|GLPI_TICKET_TITLE|is the Ticket title (=name) field|Read|1|a string|
+|GLPI_TICKET_DESCRIPTION|is the Ticket description (=content) field|Read|1|a string|
+|GLPI_TICKET_DUE_DATE|is the Ticket Due Date|Read|1 + 4|'YYYY-MM-DD HH:mm'|
+|GLPI_TICKET_URGENCY|is the Ticket Urgency field|Read|1 + 4|1 to 5
+|GLPI_ITEM_IMPACT|is the Ticket Impact field|Read|1 + 4|1 to 5
+|GLPI_ITEM_PRIORITY|is the Ticket Priority field|Read|1 + 4|1 to 5
+|GLPI_TICKET_GLOBAL_VALIDATION|is the Ticket global validation field|Read|1 + 4|1 to 4 (for 'none', 'waiting', 'accepted', rejected')
+|GLPI_TICKET_TECHNICIAN_GLPI_ID|is the GLPI ID of the assigned technician of the Ticket|Read|1|a number|
+|GLPI_TICKET_TECHNICIAN_PM_ID|is the ProcessMaker UID of the assigned technician of the Ticket|Read|1|a string
+|GLPI_ITEM_ITIL_CATEGORY_ID|is the ITIL category of the item (Ticket,...)|Read|1 + 4|a number
+|GLPI_SELFSERVICE_CREATED|is a flag to indicate that case has been started via simplified interface|Read|2|1
+|GLPI_URL|is the URL of the GLPI web application|Read|1 + 2|'http://itsm.acme.com/'
+Events:
+1. Start of case from central interface
+2. Start of case from simplified interface. Note that variable GLPI_SELFSERVICE_CREATED is not existing at all when case is started via central interface.
+3. At any time during case execution
+4. At any update of Ticket
 
 Note 1: variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx
 Note 2: plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.
