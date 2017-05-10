@@ -2,7 +2,7 @@ Some case variables are injected into the case by the plugin. At ticket creation
 
 |Variable Name|Description|R/W|Event codes|Values|
 |-|-|-|-|-|
-|GLPI_ITEM_CAN_BE_SOLVED|Flag inform GLPI that ticket hosting the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Write|3|0 or 1|
+|GLPI_ITEM_CAN_BE_SOLVED|To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Write|3|0 or 1|
 |GLPI_TICKET_ID|Ticket ID|Read|1|a number|
 |GLPI_ITEM_TYPE|Type of the object that hosts the case|Read|1|'Ticket' (in future will contain 'Problem' and 'Change')|
 |GLPI_TICKET_REQUESTER_GLPI_ID|GLPI ID of the requester of the Ticket|Read|1|a number|
