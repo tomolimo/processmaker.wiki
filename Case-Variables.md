@@ -1,8 +1,6 @@
-## Case Variables
+Some case variables are injected into the case by the plugin. At ticket creation and/or updates, from central interface and/or simplified interface. They can be used in the running case to get info from GLPI or to give back some info to GLPI.
 
-=> some case variables are automatically injected into the case by the plugin. At ticket creation and updates. They can be used in the running case to get info from GLPI or to give back some info to GLPI.
-
-|Variable Name|Description|R/W|Events|Values|
+|Variable Name|Description|R/W|Event codes|Values|
 |-|-|-|-|-|
 |GLPI_ITEM_CAN_BE_SOLVED|is a boolean variable that can be used to inform GLPI that the ticket hosting the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Write|3|0 or 1|
 |GLPI_TICKET_ID|is the Ticket ID|Read|1|a number|
@@ -21,7 +19,8 @@
 |GLPI_ITEM_ITIL_CATEGORY_ID|is the ITIL category of the item (Ticket,...)|Read|1 + 4|a number|
 |GLPI_SELFSERVICE_CREATED|is a flag to indicate that case has been started via simplified interface|Read|2|1|
 |GLPI_URL|is the URL of the GLPI web application|Read|1 + 2|'http://itsm.acme.com/'|
-Events:
+
+Event codes:
 1. Start of case from central interface
 2. Start of case from simplified interface. Note that variable GLPI_SELFSERVICE_CREATED is not existing at all when case is started via central interface.
 3. At any time during case execution
