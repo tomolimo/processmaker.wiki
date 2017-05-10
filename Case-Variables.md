@@ -14,17 +14,25 @@ Some case variables are injected into the case by the plugin. At ticket creation
 |GLPI_ITEM_IMPACT|Ticket Impact field|Read|1 + 4|1 to 5|
 |GLPI_ITEM_PRIORITY|Ticket Priority field|Read|1 + 4|1 to 5|
 |GLPI_TICKET_GLOBAL_VALIDATION|Ticket global validation field|Read|1 + 4|1 to 4 (for 'none', 'waiting', 'accepted', rejected')|
-|GLPI_TICKET_TECHNICIAN_GLPI_ID|GLPI ID of the assigned technician of the Ticket|Read|1|a number|
-|GLPI_TICKET_TECHNICIAN_PM_ID|ProcessMaker UID of the assigned technician of the Ticket|Read|1|a string|
+|GLPI_TICKET_TECHNICIAN_GLPI_ID|GLPI ID of the assigned technician of the Ticket|Read|1 + 6|a number|
+|GLPI_TICKET_TECHNICIAN_PM_ID|ProcessMaker UID of the assigned technician of the Ticket|Read|1 + 6|a string|
 |GLPI_ITEM_ITIL_CATEGORY_ID|ITIL category of the item (Ticket,...)|Read|1 + 4|a number|
 |GLPI_SELFSERVICE_CREATED|Flag to indicate that case has been started via simplified interface|Read|2|1|
-|GLPI_URL|URL of the GLPI web application|Read|1 + 2|'http://itsm.acme.com/'|
+|GLPI_URL|URL of the GLPI web application|Read|1 + 2|'http://hostname/folder' (folder if needed)|
+|GLPI_SATISFACTION_QUALITY|Satisfaction survey result|Read|5|0 to 5|
+|GLPI_ITEM_TASK_CONTENT|Text to be used to set next task description|Write|7|a string|
+|GLPI_ITEM_APPEND_TO_TASK|Text to append to current solved task description|Write|7|a string|
+|GLPI_ITEM_SET_STATUS|Can be used to change Ticket status|Write|7|1 to 12|
+|GLPI_NEXT_GROUP_TO_BE_ASSIGNED|ProcessMaker UID of a group to be assigned to next task (used only when next task is 'to be claimed') and you want to use a subset of the group with rights on the PM task|Write|7|a string
 
 Event codes:
 1. Start of case from central interface
 2. Start of case from simplified interface. Note that variable GLPI_SELFSERVICE_CREATED is not existing at all when case is started via central interface.
 3. At any time during case execution
 4. At any update of Ticket
+5. At satisfaction survey update
+6. When technicien assigned to ticket is deleted
+7. When a PM task is done
 
 Note 1: variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx
 Note 2: plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.
