@@ -2,7 +2,7 @@ Some case variables are injected into the case by the plugin. At ticket creation
 
 These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
 
-### Variables that are read in processes
+### Variables that can be read in processes
 If a process writes to them, the plugin will not use the new value.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
@@ -25,7 +25,9 @@ If a process writes to them, the plugin will not use the new value.
 |**GLPI_URL**: URL of the GLPI web application|1, 2|a string|5
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|5|0 to 5|
 
-### Variables that can be written in a process to force some actions in GLPI
+### Variables that can be written in a process
+If written in a process, then will to force some actions in GLPI.
+
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|1, 2, 3|0 or 1|1
