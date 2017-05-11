@@ -10,7 +10,7 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|R|1|a number|
 |**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|R|1|a string|
 |**GLPI_TICKET_TITLE**: Ticket title (=name) field|R|1|a string|
-|**GLPI_ITEM_TITLE**: will be used to set the title of the item|W|7|a string|3
+|**GLPI_ITEM_TITLE**: can be used to set the title of the item|W|7|a string|3
 |**GLPI_TICKET_DESCRIPTION**: Ticket description (=content) field|R|1|a string|
 |**GLPI_TICKET_DUE_DATE**: Ticket Due Date|R|1, 4|'YYYY-MM-DD HH:mm'|
 |**GLPI_TICKET_URGENCY**: Ticket Urgency field|R|1, 4|1 to 5|
