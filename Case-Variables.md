@@ -50,9 +50,9 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 4. Values 1 to 4 meanings are 'none', 'waiting', 'accepted' and rejected'.
 5. Value may also contain doc root if needed, Ex: 'http://itsm.acme.com/glpi'
 6. GLPI_NEXT_GROUP_TO_BE_ASSIGNED => Is GUID of ProcessMaker group used for next Task. Must be set in a Process Maker trigger before assignment of next task. Must be used when:    
-* Next Process Maker task assignment rule is 'Self Service' AND when several Process Maker groups have the rights to execute next task. 
+   * Next Process Maker task assignment rule is 'Self Service' AND when several Process Maker groups have the rights to execute next task. 
 or
-* Next Process Maker task assignment rule is 'Self Service Value Based Assignment'. More info on http://wiki.processmaker.com/3.0/Tasks#Assignment_Rules
+   * Next Process Maker task assignment rule is 'Self Service Value Based Assignment'. More info on http://wiki.processmaker.com/3.0/Tasks#Assignment_Rules
 
 This variable can also be used at any time when a group is assigned to a task and this group is a subset of the people with the rights to execute next task.
 
