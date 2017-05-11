@@ -8,8 +8,10 @@ Let's have a first tutorial with a very basic sample.
 And draw the lines between 'start event', task and 'end event'    
 [[images/process-tutorial1-task.png]]    
 1. Let's create some 'Variables' in PM server:    
-[[images/process-sample-1-3.png]]
+[[images/process-tutorial1-variables.png]]
 1. Let's create a dynaform using these variables:    
+[[images/process-tutorial1-dynaformcreation.png]]    
+Name it 'Task 1 form', and 'Save & Open' it.    
 [[images/process-sample-1-4.png]]    
 1. Note that 'Submit' button **must** have its id='btnGLPISendRequest', if you want GLPI plugin to be able to detect submit of task.    
 [[images/process-sample-1-5.png]]    
