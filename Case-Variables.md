@@ -2,36 +2,41 @@ Some case variables are injected into the case by the plugin. At ticket creation
 
 These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
 
-|Variable Name & Description|R/W in Process|Event codes|Values|Notes
-|-|-|-|-|-|
-|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|W|1, 2, 3|0 or 1|1
-|**GLPI_TICKET_ID**: Ticket ID|R|1|a number|
-|**GLPI_ITEM_TYPE**: Type of the object that hosts the case|R|1|'Ticket'|2
-|**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|R|1|a number|
-|**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|R|1|a string|
-|**GLPI_TICKET_TITLE**: Ticket title (=name) field|R|1|a string|
-|**GLPI_ITEM_TITLE**: can be used to set the title of the item|W|7|a string|3
-|**GLPI_TICKET_DESCRIPTION**: Ticket description (=content) field|R|1|a string|
-|**GLPI_TICKET_DUE_DATE**: Ticket Due Date|R|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_TICKET_URGENCY**: Ticket Urgency field|R|1, 4|1 to 5|
-|**GLPI_ITEM_IMPACT**: Ticket Impact field|R|1, 4|1 to 5|
-|**GLPI_ITEM_PRIORITY**: Ticket Priority field|R|1, 4|1 to 5|
-|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|R|1, 4|1 to 4|4
-|**GLPI_TICKET_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the Ticket|R|1, 6|a number|
-|**GLPI_TICKET_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the Ticket|R|1, 6|a string|
-|**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item (Ticket,...)|R|1, 4|a number|
-|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|R|2|1|
-|**GLPI_URL**: URL of the GLPI web application|R|1, 2|a string|5
-|**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|R|5|0 to 5|
-|**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|W|7|a string|3
-|**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|W|7|a string|3
-|**GLPI_ITEM_SET_STATUS**: Can be used to change Ticket status|W|7|1 to 12|3
-|**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**: Is UID of ProcessMaker group used for next Task. Must be set in a process trigger before assignment of next task|W|7|a string|3, 6
-|**GLPI_TICKET_FOLLOWUP_CONTENT**: to create new followups in ticket, is the content|W|7|a string|3
-|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: to create new followups in ticket, is the private flag|W|7|0 or 1|3
-|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: to create new followups in ticket, is the requesttypes_id|W|7|a number|3
-|**GLPI_ITEM_TASK_ENDDATE**: to set the end date of next task in item|W|7|'YYYY-MM-DD HH:mm:ss'|3
-|**GLPI_ITEM_TASK_STARTDATE**: to set the start date of next task in item|W|7|'YYYY-MM-DD HH:mm:ss'|3
+### Variables that are read-only in processes (=if a process writes to them, GLPI will not use the new value)
+|Variable Name & Description|Event codes|Values|Notes
+|-|-|-|-|
+|**GLPI_TICKET_ID**: Ticket ID|1|a number|
+|**GLPI_ITEM_TYPE**: Type of the object that hosts the case|1|'Ticket'|2
+|**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|1|a number|
+|**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|1|a string|
+|**GLPI_TICKET_TITLE**: Ticket title (=name) field|1|a string|
+|**GLPI_TICKET_DESCRIPTION**: Ticket description (=content) field|1|a string|
+|**GLPI_TICKET_DUE_DATE**: Ticket Due Date|1, 4|'YYYY-MM-DD HH:mm'|
+|**GLPI_TICKET_URGENCY**: Ticket Urgency field|1, 4|1 to 5|
+|**GLPI_ITEM_IMPACT**: Ticket Impact field|1, 4|1 to 5|
+|**GLPI_ITEM_PRIORITY**: Ticket Priority field|1, 4|1 to 5|
+|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|1, 4|1 to 4|4
+|**GLPI_TICKET_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the Ticket|1, 6|a number|
+|**GLPI_TICKET_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the Ticket|1, 6|a string|
+|**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item (Ticket,...)|1, 4|a number|
+|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|2|1|
+|**GLPI_URL**: URL of the GLPI web application|1, 2|a string|5
+|**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|5|0 to 5|
+
+### Variables that can be written in a process to force some actions in GLPI
+|Variable Name & Description|Event codes|Values|Notes
+|-|-|-|-|
+|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|1, 2, 3|0 or 1|1
+|**GLPI_ITEM_TITLE**: can be used to set the title of the item|7|a string|3
+|**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|7|a string|3
+|**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|7|a string|3
+|**GLPI_ITEM_SET_STATUS**: Can be used to change Ticket status|7|1 to 12|3
+|**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**: Is UID of ProcessMaker group used for next Task|7|a string|3, 6
+|**GLPI_TICKET_FOLLOWUP_CONTENT**: to create new followups in ticket, is the content|7|a string|3
+|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: to create new followups in ticket, is the private flag|7|0 or 1|3
+|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: to create new followups in ticket, is the requesttypes_id|7|a number|3
+|**GLPI_ITEM_TASK_ENDDATE**: to set the end date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_TASK_STARTDATE**: to set the start date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
 
 
 ### Event codes:
@@ -54,9 +59,9 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 or
    * Next Process Maker task assignment rule is 'Self Service Value Based Assignment'. More info on http://wiki.processmaker.com/3.0/Tasks#Assignment_Rules
 
-This variable can also be used at any time when a group is assigned to a task and this group is a subset of the people with the rights to execute next task.
+   This variable can also be used at any time when a group is assigned to a task and this group is a subset of the people with the rights to execute next task.
 
 ### General notes:
-Note 1: variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
-Note 2: plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.    
-Note 3: a case can run without these variables!
+1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
+1. plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.    
+1. a case can run without these variables!
