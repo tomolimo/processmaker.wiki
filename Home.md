@@ -16,3 +16,4 @@ In this wiki you should find all necessary information to run the processmaker p
 1. [[Case Variables]]
 1. [[Advanced Technics]]
 1. [[FAQ]]
+1. [[Restrictions of use]]
