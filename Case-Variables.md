@@ -26,7 +26,7 @@ If a process writes to them, the plugin will not use the new value.
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|5|0 to 5|
 
 ### Variables that can be written in a process
-If written in a process, then will to force some actions in GLPI.
+If written in a process, then will force some actions in GLPI.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
