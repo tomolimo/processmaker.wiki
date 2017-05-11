@@ -1,8 +1,10 @@
 Some case variables are injected into the case by the plugin. At ticket creation and/or updates, from central interface and/or simplified interface. They can be used in the running case to get info from GLPI or to give back some info to GLPI.
 
-|Variable Name & Description|R/W|Event codes|Values|
-|--|-|-|-|
-|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Write|3|0 or 1|
+These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
+
+|Variable Name & Description|R/W in Process|Event codes|Values|Notes
+|-|-|-|-|-|
+|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|Read/Write|1, 2, 3|0 or 1|1
 |**GLPI_TICKET_ID**: Ticket ID|Read|1|a number|
 |**GLPI_ITEM_TYPE**: Type of the object that hosts the case (in future will also contain 'Problem' and 'Change')|Read|1|'Ticket'|
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|Read|1|a number|
@@ -40,6 +42,9 @@ Event codes:
 5. At satisfaction survey update.
 6. When technicien assigned to ticket is deleted.
 7. When a PM task is done. And before the next one 
+
+Notes:
+1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the ticket. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then ticket cannot be solved. If you need to execute a process task after closing of ticket, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`).
 
 Note 1: variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
 Note 2: plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.    
