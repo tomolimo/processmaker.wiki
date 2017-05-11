@@ -2,7 +2,7 @@ Some case variables are injected into the case by the plugin. At ticket creation
 
 These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
 
-### Variables that are read-only in processes (=if a process writes to them, GLPI will not use the new value)
+### Variables that are read in processes (=if a process writes to them, GLPI will not use the new value)
 |Variable Name & Description|Event codes|Values|Notes
 |-|-|-|-|
 |**GLPI_TICKET_ID**: Ticket ID|1|a number|
