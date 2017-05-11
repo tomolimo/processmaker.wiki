@@ -1,4 +1,4 @@
-This section list a none exhaustive list of ProcessMaker features that are not managed by the plugin:
+This section list a non-exhaustive list of ProcessMaker features that are not managed by the plugin:
 
 * Sub-processes are not managed: planned of a future version of the plugin
 * Auto-start of scheduled processes is not supported: can be managed via an email sent to GLPI that will create a ticket and a case, see [[Automatic start of process]].
