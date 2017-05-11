@@ -11,10 +11,16 @@ And draw the lines between 'start event', task and 'end event'
 [[images/process-sample-1-3.png]]
 1. Let's create a dynaform using these variables:    
 [[images/process-sample-1-4.png]]    
-1. Note that 'Submit' button **must** have its id='btnGLPISendRequest', if you want that GLPI plugin will be able to detect end of task.    
+1. Note that 'Submit' button **must** have its id='btnGLPISendRequest', if you want GLPI plugin to be able to detect submit of task.    
 [[images/process-sample-1-5.png]]    
-1. Define assignment rules for this task (select the GLPI user you want to use for the test). This cannot be done if you have not executed the "Automatic action - pmusers" see [[Automatic actions]]    
+1. Define assignment rules for this task (select the GLPI user or group you want to use for the Tutorial 1). Also see [[Automatic actions]]    
+Right click on the task and select 'Assignment Rules'     
+On the left side of the dialog box (the 'Available users list'), search for 'GLPI users' group (if it's the name you set), and move it to the right side (the 'Assigned users list').    
+[[images/process-tutorial1-assign.png]]    
+Save the settings.    
 1. Add the newly created dynaform to the 'Task 1' in the 'Steps' menu of the task.
+Right click on the task, and select 'Steps'. Then drag/drop the 'Task 1 form' from left side of dialog box to right side.
+[[images/process-tutorial1-steps.png]]
 
 ***
 
