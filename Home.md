@@ -1,5 +1,3 @@
-# This wiki is under construction
-
 # Welcome to the processmaker plugin wiki
 
 In this wiki you should find all necessary information to run the processmaker plugin. If not, then don't hesitate to post a new issue: https://github.com/tomolimo/processmaker/issues
