@@ -2,4 +2,6 @@ This section will give you any advanced technics that can be useful to perform a
 
 ### [[Automatic start of process]]
 
+### [[Interaction Cases in tickets]]
+
 ### To be continued...
