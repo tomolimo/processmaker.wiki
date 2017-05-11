@@ -1,1 +1,1 @@
-### [[How to view in ticket the 'Change log' and the 'Dynaforms']]
+### [[How to view the 'Change log' and the 'Dynaforms']]
