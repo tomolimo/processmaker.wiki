@@ -12,4 +12,4 @@ Let's define two groups:
 1. in 'Tutorial Group 2' add 'Tutorial User 2' and 'Tutorial User 3'
 
 ### Synchronize these groups and users with the pmusers automatic action
-see: [Sync groups and users](https://github.com/tomolimo/processmaker/wiki/GLPI-groups-are-not-synchronized-into-PM-server#solution)
+see: [Sync groups and users](https://github.com/tomolimo/processmaker/wiki/Automatic-actions#1-pmusers-synchronize-glpi-users-and-groups-into-processmaker)
