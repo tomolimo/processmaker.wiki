@@ -16,7 +16,7 @@ And to be read before using PM plugin: <http://wiki.processmaker.com/index.php/P
 1. When a case is started (=created) in a ticket, some ticket information are sent to the case. these are in fact case variables.
 1. When a case is derived (goes from one task to another), some case variables are read by the plugin and are used to perform some actions on the ticket tasks (the one that just finished and the one that just started).
 1. Notificatons are managed by the task notifications in GLPI, then no notifications are managed by the plugin.
-1. Process Design the wiki si very good to: <http://wiki.processmaker.com/3.0/Processes>
+1. See the Process Design wiki which is very good here: <http://wiki.processmaker.com/3.0/Processes>
 
 ## Workflow execution
 ### Case => is an running instance of a process. A case is embedded into a Ticket and viewed in a dedicated Ticket tab (called 'Process - Case'). One and only one case can be linked to a ticket.
