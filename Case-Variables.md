@@ -4,7 +4,7 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 
 |Variable Name & Description|R/W in Process|Event codes|Values|Notes
 |-|-|-|-|-|
-|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|R/W|1, 2, 3|0 or 1|1
+|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|W|1, 2, 3|0 or 1|1
 |**GLPI_TICKET_ID**: Ticket ID|R|1|a number|
 |**GLPI_ITEM_TYPE**: Type of the object that hosts the case|R|1|'Ticket'|2
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|R|1|a number|
@@ -23,8 +23,8 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|R|2|1|
 |**GLPI_URL**: URL of the GLPI web application|R|1, 2|a string|5
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|R|5|0 to 5|
-|**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|R/W|7|a string|3
-|**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|R/W|7|a string|3
+|**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|W|7|a string|3
+|**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|W|7|a string|3
 |**GLPI_ITEM_SET_STATUS**: Can be used to change Ticket status|W|7|1 to 12|3
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**: Is UID of ProcessMaker group used for next Task. Must be set in a process trigger before assignment of next task|W|7|a string|3, 6
 |**GLPI_TICKET_FOLLOWUP_CONTENT**: to create new followups in ticket, is the content|W|7|a string|3
