@@ -65,17 +65,18 @@ Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
 [[images/tutorial2-started case 4.png]]   
 Also check the header tab of the ticket:  
 The title and the descrition of the ticket should be the value computed in the trigger.
-1. logout from GLPI, and login with TutorialUser1, You should be able to see in the 'Your planning' the task to be done. click on it, and you shoul dgo directly to the task
+1. logout from GLPI, and login with TutorialUser1, You should be able to see in the 'Your planning' the task to be done. click on it, and you should go directly to the task
 [[images/tutorial2-user1-task2.png]]  
 The map:  
-[[images/tutorial2-user1-task2-map.png]]
+[[images/tutorial2-user1-task2-map.png]]  
+You may click on the tasks, and you'll get some information about them.
 The case history:  
 [[images/tutorial2-user1-task2-case history.png]]
-The change log:  
+The change log (which is a history of the case variables:  
 [[images/tutorial2-user1-task2-change log.png]]
 The dynaforms:  
 [[images/tutorial2-user1-task2-dynaforms.png]]
-Which you may view by selecting one, and a click on 'preview'.
+Which you may view by selecting one, and a click on 'Preview'.
 
 
 ### Remarks
