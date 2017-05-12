@@ -29,10 +29,17 @@ Right click on the task, and select 'Steps'. Then drag/drop the 'Task 1 form' fr
 
 ***
 
-1. Go to GLPI in the Process List, and "Synchronize Process List", you should be able to see the newly created process, Edit it, and go to 'Task List', and click on 'Synchronize Task list', and then you should be able to see the newly created task:    
+1. Go to GLPI in the Process List, and click on "Synchronize Process List", you should be able to see the newly created process,   
+[[images/newly created process.png]]   
+1. Edit it, and go to 'Task List', and click on 'Synchronize Task list', and then you should be able to see the newly created task:    
 [[images/process-sample-1-2.png]]    
-1. Define the authorizations for this process: 'root entity' - '_your current profile_' - 'R'. '_your current profile_' must be replaced by the profile you want to use.
-1. Activate this process
+1. Define the authorizations for this process: 'root entity' - '_your current profile_' - 'R'. '_your current profile_' must be replaced by the profile you want to use.   
+[[images/tutorial1-process authorizations.png]]   
+1. Activate this process    
+[[images/tutorial1-activate process.png]]    
 1. Go to an existing ticket, go to 'Process - Case' tab and pull-down the dropdown list: you should be able to select the 'Tutorial 1' process. Then press Start:    
+[[images/tutorial1-case start.png]]    
+1. You should be able to view the first task of the case
 [[images/process-sample-1-6.png]]    
+1. Play with the case :)
 
