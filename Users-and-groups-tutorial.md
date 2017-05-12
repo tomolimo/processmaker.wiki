@@ -2,6 +2,7 @@ Let's define groups and users to be used for tutorials:
 ### Users
 Let's define three users:
 [[images/tutorials users.png]]
+With passwords like logins
 
 ### Groups
 Let's define two groups:
