@@ -1,5 +1,5 @@
 A case can be started during ticket creation using a 'specific expression' in the ticket description.
-For this you need to know the UID of the process. You may find it in the process list in the plugin:
+For this you need to know the UID of the process. You may find it in the process list in the plugin ('Tools > ProcessMaker' menu):
 [[images/process_guid-.png]]
 
 If the description of the ticket (=content field of ticket) contains an expression that matches the following regex:   
