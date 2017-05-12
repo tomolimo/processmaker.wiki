@@ -2,3 +2,55 @@ Here, we'll learn how to configure and run a case from simplified interface (= s
 
 We are going to re-use the [[Tutorial 1]] sample.
 
+Let's say that we would like to start a case from 'Tutorial 2' process for a category named '79000 - General' when creating a 'Request' ticket via self-service interface.
+
+### In ProcessMaker
+1. Open 'Tutorial 1' process
+1. When in PM Designer, Save as current process
+[[images/tutorial2-designer save as process.png]]
+1. Input new title 'Tutorial 2'
+1. Create a new dynaform, name it 'Sum-up form', and open it
+1. Add a web control 'H1 title', and set label 'Request sum-up'
+1. Add a 'T textarea' web control, and create variable 'UserRequestSumUp' (this name MUST be respected), set display mode to view.
+[[images/tutorial2-textarea display mode.png]]
+1. Add a submit button with the special id 'btnGLPISendRequest' (this id MUST be respected), and set label 'Send Request'.
+[[images/tutorial2-sum-up form.png]]
+1. Edit dynaform 'Task 1 form', and export it, then delete submit button.
+1. Add a new task to the process:
+[[images/tutorial2-add add new task.png]]
+1. Create a custom trigger, name it 'SetUserRequestSumUp' (for example)
+[[images/tutorial2-custom trigger.png]]
+Trigger code is:
+    @@UserRequestSumUp = "Reminder of the request
+    Last name:  ".@@LAST_NAME."
+    First name: ".@@FIRST_NAME."
+    Age:        ".@@AGE ;
+    
+    @@GLPI_ITEM_TITLE = "New user: ".@@LAST_NAME.", ".@@FIRST_NAME;
+	 
+1. Create a new dynaform, name it 'Validation form', import previously exported 'Task 1 form' form definition
+1. Select properties of the form itself, and set disply mode to view
+[[images/tutorial2-form display mode.png]]
+1. Open 'Task 1' task steps definition, drag drop from left side to right the 'Sum-up form' dynaform and order it like on the screencopy. Also drag drop the trigger on the 'Before Dynaform' event of the 'Sum-up form' dynaform.
+[[images/tutorial2-task 1 steps.png]]
+1. Open 'Task 2' task steps definition, and drag drop 'Validation form' dynaform from left to right.
+[[images/tutorial2-task2 steps.png]]
+1. Edit 'Assignment Rules' for 'Task 2', and add in 'Assigned users list' group 'Tutorial Group 1'
+1. Save process
+
+### In GLPI
+1. Go to 'Setup > Dropdowns' menu and click on 'Ticket categories'
+[[images/tutorial2-ticket categories.png]]
+1. Edit the category you would like to use for the Tutorial 1 process
+Set 'Visible in the simplified interface' to 'Yes', and 'Visible for request' to 'Yes', and save
+[[images/tutorial2-general category.png]]
+1. Edit the process in GLPI
+Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
+[[images/tutorial2-process definition.png]]
+1. Edit 'Authorizations' so that users with a profile authorized on simplified interface will be able to start a case
+[[images/tutorial2-authorizations.png]]
+1. Start a GPI session using this post-only (or self-service) profile
+1. Create a ticket
+1. Select ticket type 'Request'
+1. Select ticket category '79000 - General'
+[[images/tutorial2-started case.png]]
