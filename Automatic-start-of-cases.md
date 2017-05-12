@@ -1,6 +1,6 @@
 A case can be started during ticket creation using a 'specific expression' in the ticket description.
 For this you need to know the UID of the process. You may find it in the process list in the plugin:
-[[images/process_guid.png]]
+[[images/process_guid-.png]]
 
 If the description of the ticket (=content field of ticket) contains an expression that matches the following regex:   
 `/##TicketProcess:\s*#([0-9a-f]{32})\s*##/i`    
