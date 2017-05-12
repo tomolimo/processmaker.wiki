@@ -14,7 +14,7 @@ Then the plugin will start the corresponding process
 1. Of course you can start only one process with this. And only the first matching expression will be taken into account. 
 1. The writer of the ticket, will need to have the rights in one of his/her GLPI profiles on the requested process AND the rights in ProcessMaker to be assigned to the first task of this process.
 
-### Usages
+### Use cases
 1. Ticket creation via emails, with the 'specific expression' in the email body.
 1. Ticket creation via web interface (central or simplified), and manually writing the 'specific expression' in the ticket description.
 1. Ticket creation via a template associated to a ticket category. With the 'specific expression' already in the ticket description of the template.
