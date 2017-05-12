@@ -59,9 +59,9 @@ Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
 [[images/tutorial2-started case-1.png]]
 1. Fill out the fields and click on the 'next step' link (upper right)
 [[images/tutorial2-started case-2.png]]
-1. check that the sum-up reflect what you wanted to input (if not, then click on 'Previous Step', on change your inputs)
+1. Check that the sum-up reflect what you wanted to input (if not, then click on 'Previous Step', on change your inputs)
 [[images/tutorial2-started case-3.png]]
-1. then click on the submit button, and you should get a new ticket, with a task assigned to 'Tutorial User 1'.
+1. Then click on the submit button, and you should get a new ticket, with a task assigned to 'Tutorial User 1'.
 [[images/tutorial2-started case 4.png]]
 
 ### Remarks
