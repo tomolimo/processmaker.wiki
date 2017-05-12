@@ -20,14 +20,13 @@ Let's say that we would like to start a case from 'Tutorial 2' process for a cat
 [[images/tutorial2-add add new task.png]]
 1. Create a custom trigger, name it 'SetUserRequestSumUp' (for example)
 [[images/tutorial2-custom trigger.png]]
-Trigger code is:
-    @@UserRequestSumUp = "Reminder of the request
-    Last name:  ".@@LAST_NAME."
-    First name: ".@@FIRST_NAME."
-    Age:        ".@@AGE ;
-    
-    @@GLPI_ITEM_TITLE = "New user: ".@@LAST_NAME.", ".@@FIRST_NAME;
-	 
+Trigger code is:   
+> @@UserRequestSumUp = "Reminder of the request   
+  Last name:  ".@@LAST_NAME."   
+  First name: ".@@FIRST_NAME."    
+  Age:        ".@@AGE ;   
+  @@GLPI_ITEM_TITLE = "New user: ".@@LAST_NAME.", ".@@FIRST_NAME;   
+
 1. Create a new dynaform, name it 'Validation form', import previously exported 'Task 1 form' form definition
 1. Select properties of the form itself, and set disply mode to view
 [[images/tutorial2-form display mode.png]]
