@@ -1,6 +1,9 @@
 Let's have a first tutorial with a very basic sample.
 
 
+Let's create a process that will have only one task and one form, with three fields in the form: LastName, FirstName and Age (+ a submit button).
+
+
 1. In PM server, in designer panel, create a new process: 'Tutorial 1'
 1. Edit it and add a pool:    
 [[images/process-tutorial1-pool.png]]     
