@@ -1,4 +1,4 @@
-A case can be started during ticket creation using a 'magic' expression in the ticket description.
+A case can be started during ticket creation using a 'specific expression' in the ticket description.
 
 If the description of the ticket (=content field of ticket) contains an expression that matches the following regex:   
 `/##TicketProcess:\s*#([0-9a-f]{32})\s*##/i`    
@@ -13,8 +13,8 @@ Then the plugin will start the corresponding process
 1. The writer of the ticket, will need to have the rights in one of his/her GLPI profiles on the requested process AND the rights in ProcessMaker to be assigned to the first task of this process.
 
 ### Usages
-1. emails
-1. Ticket creation via web interface (central or simplified)
-1. Ticket creation via a template associated to a ticket category
-1. Ticket creation via a recurrent ticket linked to a template
+1. Ticket creation via emails, with the 'specific expression' in the email body.
+1. Ticket creation via web interface (central or simplified), and manually writing the 'specific expression' in the ticket description.
+1. Ticket creation via a template associated to a ticket category. With the 'specific expression' already in the ticket description of the template.
+1. Ticket creation via a recurrent ticket linked to a template. With the 'specific expression' already in the ticket description of the template.
 
