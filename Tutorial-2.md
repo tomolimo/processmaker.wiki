@@ -64,3 +64,7 @@ Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
 1. then click on the submit button, and you should get a new ticket, with a task assigned to 'Tutorial User 1'.
 [[images/tutorial2-started case 4.png]]
 
+### Remarks
+1. As a matter of fact, the 'SetUserRequestSumUp' trigger could have been separated into two trigers: one for setting the 'UserRequestSumUp' variable, and one to set the title of the future ticket.
+1. When a process is dedicated to be used in simplified interface, the last step MUST be a dynaform and have a field named 'UserRequestSumUp' (this field may be hidden). The value of this variable can be set in a trigger or by any possible means.
+1. When in a task, there are several steps (or dynaforms), only the last one MUST have the button with the special id 'btnGLPISendRequest'.
