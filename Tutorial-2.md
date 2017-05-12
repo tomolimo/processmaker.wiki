@@ -22,7 +22,7 @@ Let's say that we would like to start a case from 'Tutorial 2' process for a cat
 [[images/tutorial2-custom trigger.png]]    
 Trigger code is:
 
-```
+```PHP
 @@UserRequestSumUp = "Reminder of the request   
 Last name:  ".@@LAST_NAME."  
 First name: ".@@FIRST_NAME."  
@@ -55,5 +55,12 @@ Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
 1. Start a GPI session using this post-only (or self-service) profile
 1. Create a ticket
 1. Select ticket type 'Request'
-1. Select ticket category '79000 - General'
-[[images/tutorial2-started case.png]]
+1. Select ticket category '79000 - General', and then the case should start, and you should get:
+[[images/tutorial2-started case-1.png]]
+1. Fill out the fields and click on the 'next step' link (upper right)
+[[images/tutorial2-started case-2.png]]
+1. check that the sum-up reflect what you wanted to input (if not, then click on 'Previous Step', on change your inputs)
+[[images/tutorial2-started case-3.png]]
+1.then click on the submit button, and you should get a new ticket, with a task assigned to 'Tutorial User 1'.
+[[images/tutorial2-started case 4.png]]
+
