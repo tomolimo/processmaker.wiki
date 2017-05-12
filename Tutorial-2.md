@@ -62,9 +62,23 @@ Set 'Ticket type' to 'Request', and 'ITIL Category' to '79000 - General'
 1. Check that the sum-up reflect what you wanted to input (if not, then click on 'Previous Step', on change your inputs)
 [[images/tutorial2-started case-3.png]]
 1. Then click on the submit button, and you should get a new ticket, with a task assigned to 'Tutorial User 1'.
-[[images/tutorial2-started case 4.png]]
+[[images/tutorial2-started case 4.png]]   
+Also check the header tab of the ticket:  
+The title and the descrition of the ticket should be the value computed in the trigger.
+1. logout from GLPI, and login with TutorialUser1, You should be able to see in the 'Your planning' the task to be done. click on it, and you shoul dgo directly to the task
+[[images/tutorial2-user1-task2.png]]  
+The map:  
+[[images/tutorial2-user1-task2-map.png]]
+The case history:  
+[[images/tutorial2-user1-task2-case history.png]]
+The change log:  
+[[images/tutorial2-user1-task2-change log.png]]
+The dynaforms:  
+[[images/tutorial2-user1-task2-dynaforms.png]]
+Which you may view by selecting one, and a click on 'preview'.
+
 
 ### Remarks
-1. As a matter of fact, the 'SetUserRequestSumUp' trigger could have been separated into two trigers: one for setting the 'UserRequestSumUp' variable, and one to set the title of the future ticket.
+1. As a matter of fact, the 'SetUserRequestSumUp' trigger could have been separated into two triggers: one for setting the 'UserRequestSumUp' variable, and one to set the title of the future ticket.
 1. When a process is dedicated to be used in simplified interface, the last step MUST be a dynaform and have a field named 'UserRequestSumUp' (this field may be hidden). The value of this variable can be set in a trigger or by any possible means.
 1. When in a task, there are several steps (or dynaforms), only the last one MUST have the button with the special id 'btnGLPISendRequest'.
