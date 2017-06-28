@@ -4,4 +4,6 @@ This section will give you any advanced technics that can be useful to perform a
 
 ### [[Interaction of cases between tickets]]
 
+### [[Debug ProcessMaker process triggers]]
+
 ### To be continued...
