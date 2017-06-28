@@ -4,6 +4,6 @@ This section will give you any advanced technics that can be useful to perform a
 
 ### [[Interaction of cases between tickets]]
 
-### [[Debug ProcessMaker process triggers]]
+### [Debug ProcessMaker Process triggers](https://github.com/tomolimo/processmaker-server/wiki/Debug-ProcessMaker-process-triggers)
 
 ### To be continued...
