@@ -13,7 +13,7 @@
 ### MySQL (or MariaDB) setup
 
 4. Set SQL server hostname: it's used by the plugin to access the SQL DB of ProcessMaker server
-5. SQLL user and password. If 'Test successful' doesn't appear, then you **must** fix this before next step of configuration.
+5. SQL user and password. If 'Test successful' doesn't appear, then you **must** fix this before next step of configuration.
 
 ### Miscellaneous settings
 6. Set theme name: is one in ('glpi_classic', 'glpi_neoclassic').
