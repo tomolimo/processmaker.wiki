@@ -8,7 +8,7 @@ If a process writes to them, the plugin will not use the new value.
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
 |**GLPI_TICKET_ID**: Ticket ID|1|a number|
-|**GLPI_ITEM_TYPE**: Type of the object that hosts the case|1|'Ticket'|2
+|**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1|'Ticket'|2
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|1|a number|
 |**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|1|a string|
 |**GLPI_TICKET_TITLE**: Ticket title (=name) field|1|a string|
