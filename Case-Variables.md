@@ -7,8 +7,8 @@ If a process writes to them, the plugin will not use the new value.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
-|**GLPI_TICKET_ID**: Ticket ID|1, 8|a number|
-|**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1, 2|'Ticket'|2
+|**GLPI_TICKET_ID**: Ticket ID|1, 8 (3.1.6)|a number|
+|**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1, 2 (3.1.6)|'Ticket'|2
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|1|a number|
 |**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|1|a string|
 |**GLPI_TICKET_TITLE**: Ticket title (=name) field|1|a string|
@@ -51,7 +51,7 @@ If written in a process, then will force some actions in GLPI.
 5. At satisfaction survey update.
 6. When technician assigned to ticket is deleted.
 7. When a PM task is done. And before the next one
-8. Set right after save of first case task, when case is started via simplified interface.
+8. Set right after save of first case task, when case is started via simplified interface (release 3.1.6).
 
 ### Notes:
 1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the ticket. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then ticket cannot be solved. If you need to execute a process task after closing of ticket, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`).
