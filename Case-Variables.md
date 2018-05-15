@@ -41,6 +41,9 @@ If written in a process, then will force some actions in GLPI.
 |**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: to create new followups in ticket, is the requesttypes_id|7|a number|3
 |**GLPI_ITEM_TASK_ENDDATE**: to set the end date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
 |**GLPI_ITEM_TASK_STARTDATE**: to set the start date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: to set the ID of solution template (since 3.3.0)|7|an integer|3, 7
+|**GLPI_ITEM_SET_SOLUTION_TYPE_ID**: to set the ID of solution type (since 3.3.0)|7|an integer|3, 7
+|**GLPI_ITEM_APPEND_TO_SOLUTION_DESCRIPTION**: to set the solution description (since 3.3.0)|7|a string|3, 7
 
 
 ### Event codes:
@@ -65,6 +68,7 @@ or
    * Next Process Maker task assignment rule is 'Self Service Value Based Assignment'. More info on http://wiki.processmaker.com/3.0/Tasks#Assignment_Rules
 
    This variable can also be used at any time when a group is assigned to a task and this group is a subset of the people with the rights to execute next task.
+7. This group of variables can be used to add a solution to an item (currently only Ticket). Depending on your business requirements about item solving, you may use one or more of these variables.
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
