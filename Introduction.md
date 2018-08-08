@@ -13,3 +13,7 @@ You need to have an installed and running ProcessMaker server instance to be abl
 Ticket example:
 
 [[images/Ticket sample.png]]
+
+With its linked case:
+
+[[images/Process cases - MAP sample.png]]
