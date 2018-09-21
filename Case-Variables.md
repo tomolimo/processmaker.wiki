@@ -41,6 +41,9 @@ If written in a process, then will force some actions in GLPI.
 |**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: to create new followups in ticket, is the requesttypes_id|7|a number|3
 |**GLPI_ITEM_TASK_ENDDATE**: to set the end date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
 |**GLPI_ITEM_TASK_STARTDATE**: to set the start date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date of solved task in item (since 3.3.3)|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_SOLVED_TASK_STARTDATE**: to set the start date of solved task in item (since 3.3.3)|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state of solved task in item to INFORMATION (since 3.3.3)|7|0 or 1|3
 |**GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: to set the ID of solution template (since 3.3.0)|7|an integer|3, 7
 |**GLPI_ITEM_SET_SOLUTION_TYPE_ID**: to set the ID of solution type (since 3.3.0)|7|an integer|3, 7
 |**GLPI_ITEM_APPEND_TO_SOLUTION_DESCRIPTION**: to set the solution description (since 3.3.0)|7|a string|3, 7
