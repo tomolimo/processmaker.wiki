@@ -14,8 +14,8 @@ If a process writes to them, the plugin will not use the new value.
 |**GLPI_TICKET_TITLE**: Ticket title (=name) field|1|a string|
 |**GLPI_TICKET_DESCRIPTION**: Ticket description (=content) field|1|a string|
 |**GLPI_ITEM_OPENING_DATE**: Item opening date (since 3.3.5)|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_TICKET_DUE_DATE**: Ticket Due Date|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_TICKET_URGENCY**: Ticket Urgency field|1, 4|1 to 5|
+|**GLPI_TICKET_DUE_DATE**: Ticket Due Date (is replaced by **GLPI_ITEM_DUE_DATE**)|1, 4|'YYYY-MM-DD HH:mm'|
+|**GLPI_TICKET_URGENCY**: Ticket Urgency field (is replaced by **GLPI_ITEM_URGENCY**)|1, 4|1 to 5|
 |**GLPI_ITEM_IMPACT**: Ticket Impact field|1, 4|1 to 5|
 |**GLPI_ITEM_PRIORITY**: Ticket Priority field|1, 4|1 to 5|
 |**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|1, 4|1 to 4|4
