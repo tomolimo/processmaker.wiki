@@ -7,7 +7,7 @@ If a process writes to them, the plugin will not use the new value.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
-|**GLPI_TICKET_ID**: Ticket ID|1, 8|a number|
+|**GLPI_TICKET_ID**: Ticket ID (is replaced by **GLPI_ITEM_ID**)|1, 8|a number|
 |**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1, 2|'Ticket'|2
 |**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|1|a number|
 |**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|1|a string|
@@ -62,7 +62,7 @@ If written in a process, then will force some actions in GLPI.
 
 ### Notes:
 1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the ticket. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then ticket cannot be solved. If you need to execute a process task after closing of ticket, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`).
-2. GLPI_ITEM_TYPE will, in future, also contain 'Problem' and 'Change'.
+2. GLPI_ITEM_TYPE can also contain 'Problem' or 'Change'.
 3. Value is reset by plugin to '' (empty string) after use.
 4. Values 1 to 4 meanings are 'none', 'waiting', 'accepted' and rejected'.
 5. Value may also contain doc root if needed, Ex: 'http://itsm.acme.com/glpi'
