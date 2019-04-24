@@ -35,7 +35,7 @@ If written in a process, then will force some actions in GLPI.
 |**GLPI_ITEM_TITLE**: can be used to set the title of the item|7|a string|3
 |**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|7|a string|3
 |**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|7|a string|3
-|**GLPI_ITEM_SET_STATUS**: Can be used to change Ticket status|7|1 to 12|3
+|**GLPI_ITEM_SET_STATUS**: Can be used to change Ticket status|7|1 to 12|3, 8
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**: Is UID of ProcessMaker group used for next Task|7|a string|3, 6
 |**GLPI_TICKET_FOLLOWUP_CONTENT**: to create new followups in ticket, is the content|7|a string|3
 |**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: to create new followups in ticket, is the private flag|7|0 or 1|3
@@ -73,6 +73,7 @@ or
 
    This variable can also be used at any time when a group is assigned to a task and this group is a subset of the people with the rights to execute next task.
 7. This group of variables can be used to add a solution to an item (currently only Ticket). Depending on your business requirements about item solving, you may use one or more of these variables.
+8. The possible values are 1 (=new), 2 (=assigned), 3 (=planned), 4 (=waiting), 5 (=solved), 6 (=closed), 7 (=accepted), 8 (=observe), 9 (=evaluation), 10 (=approval), 11 (=test), 12 (=qualification).
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
