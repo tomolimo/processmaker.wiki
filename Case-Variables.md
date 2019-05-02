@@ -3,29 +3,29 @@ Some case variables are injected into the case by the plugin. At ticket creation
 These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
 
 ### Variables that can be read in processes
-If a process writes to them, the plugin will not use the new value.
+These variables are used to send information to a case. Most of them are read-only: a process can read them but if it writes to them, the new values will not be used, and may be overwritten by the plugin.
 
-|Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
-|-|-|-|-|
-|**GLPI_ITEM_ID**: Item ID that hosts the case|1, 8|a number|
-|**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1, 2|a string, see note|2
-|**GLPI_TICKET_TYPE**: Ticket type field: incident or request|1|1 for an incident, 2 for a request|
-|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|1|a number|
-|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the item|1|a string|
-|**GLPI_ITEM_TITLE**: Item title (=name) field|1|a string|
-|**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|1|a string|
-|**GLPI_ITEM_OPENING_DATE**: Item opening date (since 3.3.5)|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_ITEM_DUE_DATE**: Item Due Date|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_ITEM_URGENCY**: Item Urgency field|1, 4|1 to 5|
-|**GLPI_ITEM_IMPACT**: Item Impact field|1, 4|1 to 5|
-|**GLPI_ITEM_PRIORITY**: Item Priority field|1, 4|1 to 5|
-|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|1, 4|1 to 4|4
-|**GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item|1, 6|a number|
-|**GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item|1, 6|a string|
-|**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item (Ticket,...)|1, 4|a number|
-|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|2|1|
-|**GLPI_URL**: URL of the GLPI web application|1, 2|a string|5
-|**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|5|0 to 5|
+|Variable Name & Description|RO/RW|[Event codes](#event-codes)|Values|[Notes](#notes)
+|-|-|-|-|-|
+|**GLPI_ITEM_ID**: Item ID that hosts the case|RO|1, 8|a number|
+|**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|RO|1, 2|a string, see note|2
+|**GLPI_TICKET_TYPE**: Ticket type field: incident or request|RO|1|1 for an incident, 2 for a request|
+|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|RO|1|a number|
+|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the item|RO|1|a string|
+|**GLPI_ITEM_TITLE**: Item title (=name) field|RW|1|a string|
+|**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|RO|1|a string|
+|**GLPI_ITEM_OPENING_DATE**: Item opening date (since 3.3.5)|RO|1, 4|'YYYY-MM-DD HH:mm'|
+|**GLPI_ITEM_DUE_DATE**: Item Due Date|RW|1, 4|'YYYY-MM-DD HH:mm'|
+|**GLPI_ITEM_URGENCY**: Item Urgency field|RO|1, 4|1 to 5|
+|**GLPI_ITEM_IMPACT**: Item Impact field|RO|1, 4|1 to 5|
+|**GLPI_ITEM_PRIORITY**: Item Priority field|RO|1, 4|1 to 5|
+|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|RO|1, 4|1 to 4|4
+|**GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item|RO|1, 6|a number|
+|**GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item|RO|1, 6|a string|
+|**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item (Ticket,...)|RO|1, 4|a number|
+|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1|
+|**GLPI_URL**: URL of the GLPI web application|RO|1, 2|a string|5
+|**GLPI_SATISFACTION_QUALITY**: Satisfaction survey result|RO|5|0 to 5|
 
 ### Variables that can be written in a process
 If written in a process, then will force some actions in GLPI.
@@ -43,12 +43,14 @@ If written in a process, then will force some actions in GLPI.
 |**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: to create new followups in ticket, is the requesttypes_id|7|a number|3
 |**GLPI_ITEM_TASK_ENDDATE**: to set the end date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
 |**GLPI_ITEM_TASK_STARTDATE**: to set the start date of next task in item|7|'YYYY-MM-DD HH:mm:ss'|3
+|**GLPI_ITEM_TASK_REMINDER**: to set a reminder of next task in item (since 3.4.9)|7|a number of seconds before task start date|3
 |**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date of solved task in item (since 3.3.3)|7|'YYYY-MM-DD HH:mm:ss'|3
 |**GLPI_ITEM_SOLVED_TASK_STARTDATE**: to set the start date of solved task in item (since 3.3.3)|7|'YYYY-MM-DD HH:mm:ss'|3
 |**GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state of solved task in item to INFORMATION (since 3.3.3)|7|0 or 1|3
 |**GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: to set the ID of solution template (since 3.3.0)|7|an integer|3, 7
 |**GLPI_ITEM_SET_SOLUTION_TYPE_ID**: to set the ID of solution type (since 3.3.0)|7|an integer|3, 7
 |**GLPI_ITEM_APPEND_TO_SOLUTION_DESCRIPTION**: to set the solution description (since 3.3.0)|7|a string|3, 7
+|**GLPI_ITEM_DUE_DATE**: to set the due date for the item (since 3.4.9)|7|'YYYY-MM-DD HH:mm:ss'|3
 
 
 ### Event codes:
