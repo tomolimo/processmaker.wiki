@@ -7,21 +7,21 @@ If a process writes to them, the plugin will not use the new value.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
-|**GLPI_TICKET_ID**: Ticket ID (is superseded by **GLPI_ITEM_ID**)|1, 8|a number|
 |**GLPI_ITEM_ID**: Item ID that hosts the case|1, 8|a number|
 |**GLPI_ITEM_TYPE**: Type of the GLPI object that hosts the case|1, 2|a string, see note|2
-|**GLPI_TICKET_REQUESTER_GLPI_ID**: GLPI ID of the requester of the Ticket|1|a number|
-|**GLPI_TICKET_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the Ticket|1|a string|
-|**GLPI_TICKET_TITLE**: Ticket title (=name) field|1|a string|
-|**GLPI_TICKET_DESCRIPTION**: Ticket description (=content) field|1|a string|
+|**GLPI_TICKET_TYPE**: Ticket type field: incident or request|1|1 for an incident, 2 for a request|
+|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|1|a number|
+|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker UID of the requester of the item|1|a string|
+|**GLPI_ITEM_TITLE**: Item title (=name) field|1|a string|
+|**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|1|a string|
 |**GLPI_ITEM_OPENING_DATE**: Item opening date (since 3.3.5)|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_TICKET_DUE_DATE**: Ticket Due Date (is replaced by **GLPI_ITEM_DUE_DATE**)|1, 4|'YYYY-MM-DD HH:mm'|
-|**GLPI_TICKET_URGENCY**: Ticket Urgency field (is replaced by **GLPI_ITEM_URGENCY**)|1, 4|1 to 5|
-|**GLPI_ITEM_IMPACT**: Ticket Impact field|1, 4|1 to 5|
-|**GLPI_ITEM_PRIORITY**: Ticket Priority field|1, 4|1 to 5|
+|**GLPI_ITEM_DUE_DATE**: Item Due Date|1, 4|'YYYY-MM-DD HH:mm'|
+|**GLPI_ITEM_URGENCY**: Item Urgency field|1, 4|1 to 5|
+|**GLPI_ITEM_IMPACT**: Item Impact field|1, 4|1 to 5|
+|**GLPI_ITEM_PRIORITY**: Item Priority field|1, 4|1 to 5|
 |**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|1, 4|1 to 4|4
-|**GLPI_TICKET_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the Ticket|1, 6|a number|
-|**GLPI_TICKET_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the Ticket|1, 6|a string|
+|**GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item|1, 6|a number|
+|**GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item|1, 6|a string|
 |**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item (Ticket,...)|1, 4|a number|
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|2|1|
 |**GLPI_URL**: URL of the GLPI web application|1, 2|a string|5
@@ -80,3 +80,19 @@ or
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx    
 1. plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID.    
 1. a case can run without these variables!
+
+### Deprecated variables 
+These variables are deprecated, and will be deleted in the future. They are all superseded by other variables that have names more representative.
+
+|Deprecated variable|Superseded by variable|
+|-|-|
+|**GLPI_TICKET_ID**|**GLPI_ITEM_ID**|
+|**GLPI_TICKET_REQUESTER_GLPI_ID**|**GLPI_ITEM_REQUESTER_GLPI_ID**|
+|**GLPI_TICKET_REQUESTER_PM_ID**|**GLPI_ITEM_REQUESTER_PM_ID**|
+|**GLPI_TICKET_TITLE**|**GLPI_ITEM_TITLE**|
+|**GLPI_TICKET_DESCRIPTION**|**GLPI_ITEM_DESCRIPTION**|
+|**GLPI_TICKET_DUE_DATE**|**GLPI_ITEM_DUE_DATE**|
+|**GLPI_TICKET_URGENCY**|**GLPI_ITEM_URGENCY**|
+|**GLPI_TICKET_TECHNICIAN_GLPI_ID**|**GLPI_ITEM_TECHNICIAN_GLPI_ID**|
+|**GLPI_TICKET_TECHNICIAN_PM_ID**|**GLPI_ITEM_TECHNICIAN_PM_ID**|
+
