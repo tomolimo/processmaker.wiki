@@ -31,7 +31,7 @@ If written in a process, then will force some actions in GLPI.
 
 |Variable Name & Description|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|
-|**GLPI_ITEM_CAN_BE_SOLVED**: To inform the ticket that the case can be solved, otherwise, ticket solution can't be set if a case is still in 'TO_DO' status|1, 2, 3|0 or 1|1
+|**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that the item can be solved, otherwise, the plugin will prevent item solving if a case is still in 'TO_DO' status|1, 2, 3|0 or 1|1
 |**GLPI_ITEM_TITLE**: can be used to set the title of the item|7|a string|3
 |**GLPI_ITEM_TASK_CONTENT**: Text to be used to set next task description and after task creation|7|a string|3
 |**GLPI_ITEM_APPEND_TO_TASK**: Text to append to current solved task description and after routing|7|a string|3
