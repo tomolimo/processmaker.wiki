@@ -62,7 +62,7 @@ If written in a process, then will force some actions in GLPI.
 
 ### Notes:
 1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the ticket. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then ticket cannot be solved. If you need to execute a process task after closing of ticket, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`).
-2. GLPI_ITEM_TYPE can also contain 'Problem' or 'Change'.
+2. GLPI_ITEM_TYPE contains either 'Ticket', 'Problem' or 'Change'.
 3. Value is reset by plugin to '' (empty string) after use.
 4. Values 1 to 4 meanings are 'none', 'waiting', 'accepted' and rejected'.
 5. Value may also contain doc root if needed, Ex: 'http://itsm.acme.com/glpi'
