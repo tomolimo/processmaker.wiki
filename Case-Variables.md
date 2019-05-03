@@ -8,58 +8,58 @@ Variables are used to send information to a case.
 * Some of them are read-write (noted below _RW_ in **Dir.** column): a process can read them and write to them: the plugin sends information from GLPI, and use them to get information back to GLPI.
 * Some of them are write-only (noted below _WO_ in **Dir.** column). The plugin will use them to get information into GLPI.
 
-| Variable Name & Description | Dir. | [Event codes](#event-codes) | Values | [Notes](#notes) | Ver |
+|Variable Name & Description|Dir.|[Event codes](#event-codes)|Values|[Notes](#notes)|Ver|
 |-|-|-|-|-|-|
-| | | | | | |
-| ***General variable*** | | | | | |
-| **GLPI_URL**: URL of the GLPI web application | RO | 1, 2 | string | 5 | |
-| **GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO | WO | 1, 2, 3 | 0 or 1 | 1 | |
-| **GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface | RO | 2 | 1 | | |
-| | | | | | |
-| ***Item general variables*** | | | | | |
-| **GLPI_ITEM_TYPE**: Type of the item that hosts the case | RO | 1, 2 | string | 2 | |
-| **GLPI_ITEM_ID**: Item ID that hosts the case | RO | 1, 8 | number | | |
-| **GLPI_ITEM_OPENING_DATE**: Item opening date | RO | 1, 4 | date | 9 | 3.3.5 |
-| **GLPI_ITEM_DUE_DATE**: Item due date (called 'Time to resolve' since GLPI 9.2) | RW | 1, 4, 7 | date | 9 | |
-| **GLPI_TICKET_TYPE**: Ticket type field | RO | 1 | 1 or 2 | 11 | |
-| **GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item | RO | 1, 4 | number | | |
-| **GLPI_ITEM_STATUS**: Status of the item | RW | 1, 4, 7 | 1 to 12 | 3, 8 | 3.4.9 |
-| **GLPI_ITEM_URGENCY**: Item Urgency field | RO | 1, 4 | 1 to 5 | | |
-| **GLPI_ITEM_IMPACT**: Item Impact field | RO | 1, 4 | 1 to 5 | | |
-| **GLPI_ITEM_PRIORITY**: Item Priority field | RO | 1, 4 | 1 to 5 | | |
-| **GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field | RO | 1, 4 | 1 to 4 | 4 | |
-| **GLPI_ITEM_TITLE**: Item title field (= *`name`* in database) | RW | 1 | string | 3 | |
-| **GLPI_ITEM_DESCRIPTION**: Item description (=content) field | RO | 1 | string | | |
-| **GLPI_SATISFACTION_QUALITY**: Satisfaction survey | RO | 5 | 0 to 5 | | |
-| | | | | | |
-| ***Item actors*** | | | | | |
-| **GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item | RO | 1 | number | | |
-| **GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker GUID of the requester of the item | RO | 1 | string | | |
-| **GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item | RO | 1, 6 | number | | |
-| **GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item | RO | 1, 6 | string | | |
-| | | | | | |
-| ***Variables that can be used to modify next task*** | | | | | |
-| **GLPI_ITEM_TASK_CONTENT**: to set description | WO | 7 | string | 3 | |
-| **GLPI_ITEM_TASK_ENDDATE**: to set end date | WO | 7 | date | 3, 9 | |
-| **GLPI_ITEM_TASK_STARTDATE**: to set the start date | WO | 7 | date | 3, 9 | |
-| **GLPI_ITEM_TASK_REMINDER**: to set a reminder | WO | 7 | number | 3, 10 | 3.4.9 |
-| **GLPI_ITEM_TASK _GROUP**: ProcessMaker group GUID to be assigned | WO | 7 | string | 3, 6 | 3.4.9 |
-| | | | | | |
-| ***Variables that can be used to modify current solved task*** | | | | | |
-| **GLPI_ITEM_APPEND_TO_TASK**: to append to task description | WO | 7 | string | 3 | |
-| **GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date | WO | 7 | date | 3, 9 | 3.3.3 |
-| **GLPI_ITEM_SOLVED_TASK_STARTDATE**: to set the start date | WO | 7 | date | 3, 9 | 3.3.3 |
-| **GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state to INFORMATION (this will change type of task from TODO to INFORMATION) | WO | 7 | 0 or 1 | 3 | 3.3.3 |
-| | | | | | |
-| ***Variables that can be used to create follow-ups*** | | | | | |
-| **GLPI_TICKET_FOLLOWUP_CONTENT**: follow-up description | WO | 7 | string | 3, 12 | |
-| **GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: follow-up private flag | WO | 7 | 0 or 1 | 3, 12 | |
-| **GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: follow-up requesttypes_id | WO | 7 | number | 3, 12 | |
-| | | | | | |
-| ***Variables that can be used to add a solution to item*** | | | | | |
-| **GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: ID of solution template | WO | 7 | number | 3, 7 | 3.3.0 |
-| **GLPI_ITEM_SET_SOLUTION_TYPE_ID**: ID of solution type | WO | 7 | number | 3, 7 | 3.3.0 |
-| **GLPI_ITEM_APPEND_TO_SOLUTION_DESCRIPTION**: solution description | WO | 7 | string | 3, 7 | 3.3.0 |
+|||||||
+|***General variable***||||||
+|**GLPI_URL**: URL of the GLPI web application|RO|1, 2|string|5||
+|**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1||
+|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1|||
+|||||||
+|***Item general variables***||||||
+|**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2||
+|**GLPI_ITEM_ID**: Item ID that hosts the case|RO|1, 8|number|||
+|**GLPI_ITEM_OPENING_DATE**: Item opening date|RO|1, 4|date|9|3.3.5|
+|**GLPI_ITEM_DUE_DATE**: Item due date (called 'Time to resolve' since GLPI 9.2)|RW|1, 4, 7|date|9||
+|**GLPI_TICKET_TYPE**: Ticket type field|RO|1|1 or 2|11||
+|**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item|RO|1, 4|number|||
+|**GLPI_ITEM_STATUS**: Status of the item|RW|1, 4, 7|1 to 12|3, 8|3.4.9|
+|**GLPI_ITEM_URGENCY**: Item Urgency field|RO|1, 4|1 to 5|||
+|**GLPI_ITEM_IMPACT**: Item Impact field|RO|1, 4|1 to 5|||
+|**GLPI_ITEM_PRIORITY**: Item Priority field|RO|1, 4|1 to 5|||
+|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|RO|1, 4|1 to 4|4||
+|**GLPI_ITEM_TITLE**: Item title field (= *`name`* in database)|RW|1|string|3||
+|**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|RO|1|string|||
+|**GLPI_SATISFACTION_QUALITY**: Satisfaction survey|RO|5|0 to 5|||
+|||||||
+|***Item actors***||||||
+|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|RO|1|number|||
+|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker GUID of the requester of the item|RO|1|string|||
+|**GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item|RO|1, 6|number|||
+|**GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item|RO|1, 6|string|||
+|||||||
+|***Variables that can be used to modify next task***||||||
+|**GLPI_ITEM_TASK_CONTENT**: to set description|WO|7|string|3||
+|**GLPI_ITEM_TASK_ENDDATE**: to set end date|WO|7|date|3, 9||
+|**GLPI_ITEM_TASK_STARTDATE**: to set the start date|WO|7|date|3, 9||
+|**GLPI_ITEM_TASK_REMINDER**: to set a reminder|WO|7|number|3, 10|3.4.9|
+|**GLPI_ITEM_TASK _GROUP**: ProcessMaker group GUID to be assigned|WO|7|string|3, 6|3.4.9|
+|||||||
+|***Variables that can be used to modify current solved task***||||||
+|**GLPI_ITEM_APPEND_TO_TASK**: to append to task description|WO|7|string|3||
+|**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date|WO|7|date|3, 9|3.3.3|
+|**GLPI_ITEM_SOLVED_TASK_STARTDATE**: to set the start date|WO|7|date|3, 9|3.3.3|
+|**GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state to INFORMATION (this will change type of task from TODO to INFORMATION)|WO|7|0 or 1|3|3.3.3|
+|||||||
+|***Variables that can be used to create follow-ups***||||||
+|**GLPI_TICKET_FOLLOWUP_CONTENT**: follow-up description|WO|7|string|3, 12||
+|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: follow-up private flag|WO|7|0 or 1|3, 12||
+|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: follow-up requesttypes_id|WO|7|number|3, 12||
+|||||||
+|***Variables that can be used to add a solution to item***||||||
+|**GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: ID of solution template|WO|7|number|3, 7|3.3.0|
+|**GLPI_ITEM_SET_SOLUTION_TYPE_ID**: ID of solution type|WO|7|number|3, 7|3.3.0|
+|**GLPI_ITEM_APPEND_TO_SOLUTION_DESCRIPTION**: solution description|WO|7|string|3, 7|3.3.0|
 
 ### Event codes:
 1. Start of a case via central interface.
