@@ -2,8 +2,11 @@ Some case variables are injected into the case by the plugin. At ticket creation
 
 These case variables can be used anywhere where variables can be used (Dynaforms, Triggers, Conditions, ...) see <http://wiki.processmaker.com/3.0/Variables>.
 
-### Variables that can be read in processes
-These variables are used to send information to a case. Most of them are read-only: a process can read them but if it writes to them, the new values will not be used, and may be overwritten by the plugin.
+### Variables in processes
+Variables are used to send information to a case. 
+* Some of them are read-only (noted below _RO_): a process can only read information from them. If it writes new values in them, it will have no effect in GLPI, and more than that the plugin may change the values if they have been changed in GLPI.
+* Some of them are read-write (noted below _RW_): a process can read them and write to them: the plugin sends information from GLPI, and use them to get information back to GLPI.
+* Some of them are write-only (noted below _WO_). The plugin will use them to get information into GLPI.
 
 |Variable Name & Description|RO/RW|[Event codes](#event-codes)|Values|[Notes](#notes)
 |-|-|-|-|-|
