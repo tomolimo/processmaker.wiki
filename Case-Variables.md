@@ -16,12 +16,12 @@ Variables are used to send information to a case.
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1|
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1||
 ||||||
-|***Item general variables***|||||
+|***General item variables***|||||
 |**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2|
 |**GLPI_ITEM_ID**: Item ID that hosts the case|RO|1, 8|number||
 |**GLPI_ITEM_OPENING_DATE**: Item opening date|RO|1, 4|date|9, 15|
-|**GLPI_ITEM_DUE_DATE**: Item due date (called 'Time to resolve' since GLPI 9.2)|RW|1, 4, 7|date|9|
-|**GLPI_TICKET_TYPE**: Ticket type field|RO|1|1 or 2|11|
+|**GLPI_ITEM_DUE_DATE**: Item due date (called 'Time to resolve' since GLPI 9.2)|RW|1, 4, 7|date|3, 9|
+|**GLPI_TICKET_TYPE**: Ticket type field|RO|1, 2|1 or 2|11|
 |**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item|RO|1, 4|number||
 |**GLPI_ITEM_STATUS**: Status of the item|RW|1, 4, 7|1 to 12|3, 8, 16|
 |**GLPI_ITEM_URGENCY**: Item Urgency field|RO|1, 4|1 to 5||
@@ -33,8 +33,8 @@ Variables are used to send information to a case.
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey|RO|5|0 to 5||
 ||||||
 |***Item actors***|||||
-|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|RO|1|number||
-|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker GUID of the requester of the item|RO|1|string||
+|**GLPI_ITEM_REQUESTER_GLPI_ID**: GLPI ID of the requester of the item|RO|1, 2|number||
+|**GLPI_ITEM_REQUESTER_PM_ID**: ProcessMaker GUID of the requester of the item|RO|1, 2|string||
 |**GLPI_ITEM_TECHNICIAN_GLPI_ID**: GLPI ID of the assigned technician of the item|RO|1, 6|number||
 |**GLPI_ITEM_TECHNICIAN_PM_ID**: ProcessMaker UID of the assigned technician of the item|RO|1, 6|string||
 ||||||
@@ -73,7 +73,7 @@ Variables are used to send information to a case.
 8. Set right after save of first case task, when case is started via simplified interface (since release 3.1.6).
 
 ### Notes:
-1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the item. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then item cannot be solved. If you need to execute a process task after closing of item, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`).
+1. GLPI_ITEM_CAN_BE_SOLVED is set to 0 by plugin at case start, and is read by plugin whenever someone wants to solve the item. If at least one task of the process is 'to_do' and GLPI_ITEM_CAN_BE_SOLVED=0 then item cannot be solved. If you need to execute a process task after closing of item, then set this variable to 1 in the process (`@@GLPI_ITEM_CAN_BE_SOLVED=1;`). This variable is **never** reset by the plugin.
 
 2. GLPI_ITEM_TYPE contains either 'Ticket', 'Problem' or 'Change'.
 
@@ -92,9 +92,9 @@ or
 
 7. This group of variables can be used to add a solution to an item. Depending on your business requirements about item solving, you may use one or more of these variables.
 8. The possible values are 1 (=new), 2 (=assigned), 3 (=planned), 4 (=waiting), 5 (=solved), 6 (=closed), 7 (=accepted), 8 (=observe), 9 (=evaluation), 10 (=approval), 11 (=test), 12 (=qualification).
-9. All date format must be: 'YYYY-MM-DD HH:mm:ss'
-10. A number of seconds before task start date
-11. Ticket type is either incident (= 1) or request (= 2). If item is not a Ticket, then Ticket type is an empty string.
+9. All date format must be: 'YYYY-MM-DD HH:mm:ss'. Y stands for year on 4 digits with leading zero if needed, M stands for month on 2 digits with leading zero if needed, D stands for day on 2 digits with leading zero if needed, H stands for hour on a 24 format o 2 digits with leading zero if needed, m stands for minute on 2 digits with leading zero if needed, s stands for second on 2 digits with leading zero if needed.
+10. A number of seconds before task start date. for example, if you need a reminder half an hour before the start date of the task then set this to the value 1800.
+11. Ticket type is either incident (= 1) or request (= 2). If item is not a Ticket, then Ticket type is '' (= empty string).
 12. This group of variables can be used to add a follow-up to an item. Depending on your business requirements, you may use one or more of these variables.
 13. Since release 3.3.0
 14. Since release 3.3.3
@@ -122,4 +122,5 @@ These variables are deprecated, and will be deleted in the future. They are all 
 |**GLPI_TICKET_TECHNICIAN_PM_ID**|**GLPI_ITEM_TECHNICIAN_PM_ID**|
 |**GLPI_SET_ITEM_STATUS**|**GLPI_ITEM_STATUS**|
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**|**GLPI_ITEM_TASK_GROUP**|
+|**GLPI_ITEM_INITIAL_DUE_DATE**|**GLPI_ITEM_DUE_DATE**|
 
