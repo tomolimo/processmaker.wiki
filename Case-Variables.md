@@ -20,14 +20,14 @@ Variables are used to send information to a case.
 |**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2|
 |**GLPI_ITEM_ID**: Item ID that hosts the case|RO|1, 8|number||
 |**GLPI_ITEM_OPENING_DATE**: Item opening date|RO|1, 4|date|9, 15|
-|**GLPI_ITEM_DUE_DATE**: Item due date (called 'Time to resolve' since GLPI 9.2)|RW|1, 4, 7|date|3, 9|
-|**GLPI_TICKET_TYPE**: Ticket type field|RO|1, 2|1 or 2|11|
+|**GLPI_ITEM_DUE_DATE**: Item due date field (renamed 'time to resolve' since GLPI 9.2)|RW|1, 4, 7|date|3, 9|
+|**GLPI_TICKET_TYPE**: Ticket type field (incident or request)|RO|1, 2|1 or 2|11|
 |**GLPI_ITEM_ITIL_CATEGORY_ID**: ITIL category of the item|RO|1, 4|number||
 |**GLPI_ITEM_STATUS**: Status of the item|RW|1, 4, 7|1 to 12|3, 8, 16|
-|**GLPI_ITEM_URGENCY**: Item Urgency field|RO|1, 4|1 to 5||
-|**GLPI_ITEM_IMPACT**: Item Impact field|RO|1, 4|1 to 5||
-|**GLPI_ITEM_PRIORITY**: Item Priority field|RO|1, 4|1 to 5||
-|**GLPI_TICKET_GLOBAL_VALIDATION**: Ticket global validation field|RO|1, 4|1 to 4|4|
+|**GLPI_ITEM_URGENCY**: Item urgency field|RO|1, 4|1 to 5||
+|**GLPI_ITEM_IMPACT**: Item impact field|RO|1, 4|1 to 5||
+|**GLPI_ITEM_PRIORITY**: Item priority field|RO|1, 4|1 to 5||
+|**GLPI_ITEM_GLOBAL_VALIDATION**: Item global validation field|RO|1, 4|1 to 4|4|
 |**GLPI_ITEM_TITLE**: Item title field (= *`name`* in database)|RW|1|string|3|
 |**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|RO|1|string||
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey|RO|5|0 to 5||
@@ -40,15 +40,15 @@ Variables are used to send information to a case.
 ||||||
 |***Variables that can be used to modify next task***|||||
 |**GLPI_ITEM_TASK_CONTENT**: to set description|WO|7|string|3|
-|**GLPI_ITEM_TASK_ENDDATE**: to set end date|WO|7|date|3, 9|
 |**GLPI_ITEM_TASK_STARTDATE**: to set the start date|WO|7|date|3, 9|
+|**GLPI_ITEM_TASK_ENDDATE**: to set end date|WO|7|date|3, 9|
 |**GLPI_ITEM_TASK_REMINDER**: to set a reminder|WO|7|number|3, 10, 16|
 |**GLPI_ITEM_TASK _GROUP**: ProcessMaker group GUID to be assigned|WO|7|string|3, 6, 16|
 ||||||
 |***Variables that can be used to modify current solved task***|||||
 |**GLPI_ITEM_APPEND_TO_TASK**: to append to task description|WO|7|string|3|
-|**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date|WO|7|date|3, 9,14|
 |**GLPI_ITEM_SOLVED_TASK_STARTDATE**: to set the start date|WO|7|date|3, 9, 14|
+|**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date|WO|7|date|3, 9,14|
 |**GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state to INFORMATION (this will change type of task from TODO to INFORMATION)|WO|7|0 or 1|3, 14|
 ||||||
 |***Variables that can be used to create follow-ups***|||||
@@ -79,7 +79,7 @@ Variables are used to send information to a case.
 
 3. Value is reset by plugin to '' (empty string) after use.
 
-4. Values 1 to 4 meanings are 'none', 'waiting', 'accepted' and rejected'.
+4. Possible values are 1 (=none), 2 (=waiting), 3 (=accepted) and 4 (=rejected). Is valid for Ticket and Change item types, for Problem is '' (empty string).
 
 5. Value may also contain doc root if needed, Ex: 'http://itsm.acme.com/glpi'
 
@@ -92,7 +92,7 @@ or
 
 7. This group of variables can be used to add a solution to an item. Depending on your business requirements about item solving, you may use one or more of these variables.
 8. The possible values are 1 (=new), 2 (=assigned), 3 (=planned), 4 (=waiting), 5 (=solved), 6 (=closed), 7 (=accepted), 8 (=observe), 9 (=evaluation), 10 (=approval), 11 (=test), 12 (=qualification).
-9. All date format must be: 'YYYY-MM-DD HH:mm:ss'. Y stands for year on 4 digits with leading zero if needed, M stands for month on 2 digits with leading zero if needed, D stands for day on 2 digits with leading zero if needed, H stands for hour on a 24 format o 2 digits with leading zero if needed, m stands for minute on 2 digits with leading zero if needed, s stands for second on 2 digits with leading zero if needed.
+9. All date format must be: 'YYYY-MM-DD HH:mm:ss'. Y stands for year on 4 digits with leading zero, M stands for month on 2 digits with leading zero, D stands for day on 2 digits with leading zero, H stands for hour on a 24 format o 2 digits with leading zero, m stands for minute on 2 digits with leading zero, s stands for second on 2 digits with leading zero.
 10. A number of seconds before task start date. for example, if you need a reminder half an hour before the start date of the task then set this to the value 1800.
 11. Ticket type is either incident (= 1) or request (= 2). If item is not a Ticket, then Ticket type is '' (= empty string).
 12. This group of variables can be used to add a follow-up to an item. Depending on your business requirements, you may use one or more of these variables.
@@ -120,7 +120,8 @@ These variables are deprecated, and will be deleted in the future. They are all 
 |**GLPI_TICKET_URGENCY**|**GLPI_ITEM_URGENCY**|
 |**GLPI_TICKET_TECHNICIAN_GLPI_ID**|**GLPI_ITEM_TECHNICIAN_GLPI_ID**|
 |**GLPI_TICKET_TECHNICIAN_PM_ID**|**GLPI_ITEM_TECHNICIAN_PM_ID**|
-|**GLPI_SET_ITEM_STATUS**|**GLPI_ITEM_STATUS**|
+|**GLPI_ITEM_SET_STATUS**|**GLPI_ITEM_STATUS**|
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**|**GLPI_ITEM_TASK_GROUP**|
 |**GLPI_ITEM_INITIAL_DUE_DATE**|**GLPI_ITEM_DUE_DATE**|
+|**GLPI_TICKET_GLOBAL_VALIDATION**|**GLPI_ITEM_GLOBAL_VALIDATION**|
 
