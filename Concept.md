@@ -9,7 +9,7 @@ Note: GLPI item is used in this wiki to speak about Ticket, Change or Problem.
 1. **Tasks**: these are the process tasks. these are mapped to GLPI item tasks (one to one). Consequently, the notifications are the one of the GLPI item tasks, and as these tasks are scheduled, they will appear on the people planning. One task can be assigned to a person or to a group. When assigned to a group, the task is 'to be claimed'(= someone should claim for it to be assigned to it before executing it). See [tasks](https://wiki.processmaker.com/3.2/Tasks)
 1. **Dynaforms**: these are the forms used in PM server. See [dynaforms](https://wiki.processmaker.com/3.0/Dynaforms)
 1. **Case variables**: these are the variables used in a case. These variables can be read/write by the PM plugin. See [case variables](https://wiki.processmaker.com/3.2/Variables)
-1. GLPI is the pilot (or the driver, or the master) of the processes. In current plugin state, the ProcessMaker server scheduled tasks can't be used in the processes.
+1. GLPI is the pilot (or the driver, or the master) of the processes. In current plugin version, the ProcessMaker server scheduled tasks can't be used in the processes.
 1. PM server is then a slave: the 'cases' can't evolve by themselves. Only users assigned to a PM task can run a case and make it evolve in a GLPI item.
 1. The plugin can manage sub-processes. See: [Sub-processes](https://wiki.processmaker.com/3.2/Sub-Processes).
 1. GLPI groups and users are mapped into PM groups and users.
