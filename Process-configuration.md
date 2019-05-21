@@ -35,9 +35,9 @@ Note that, you may change the translation from the task category form, but I do 
 From this form, you may define the authorizations to start a case for the process.    
 
 Example: 
-If you want to have a process started by self-service (or post-only) user, you need to:
-1. define that this process can be started for 'Request' (or 'Incident'), 
-1. define which ITIL category (or ticket category) will be used to start the process. Of course this ITIL category must also be defined as visible in simplified interface and visible for the same type then the process 'Request' (or 'Incident').
+If you want to have a case started by self-service (or post-only) user, you need to:
+1. define that this process can be started for 'Request' (or 'Incident') ticket,
+1. define which ITIL category (or ticket category) will be used to start the cases. Of course this ITIL category must also be defined as visible in simplified interface and visible for the same type than the process 'Request' (or 'Incident').
 1. define a right for self-service (or post-only) people to start it in an entity (and recursive yes/no).
 
 
