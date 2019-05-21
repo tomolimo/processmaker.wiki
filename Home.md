@@ -10,7 +10,7 @@ In this wiki you should find all necessary information to run the processmaker p
 1. [[Plugin configuration]]
 1. [[Plugin rights]]
 1. [[Plugin Process List]]
-1. [[Process Edition]]
+1. [[Process Configuration]]
 1. [[Automatic actions]]
 1. [[Tutorials]]
 1. [[Case Variables]]
