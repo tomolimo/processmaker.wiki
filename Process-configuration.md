@@ -1,4 +1,4 @@
-## Process - Edition
+## Process - Configuration
 
 A click on a process from process list screen will edit process definition in GLPI.
 
