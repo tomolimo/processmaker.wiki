@@ -20,7 +20,8 @@ Note: GLPI item is used in this wiki to speak about Ticket, Change or Problem.
 1. See the Process Design wiki which is very good here: <https://wiki.processmaker.com/3.2/Processes>
 
 ## Workflow execution
-### Case => is an running instance of a process. A case is embedded into a GLPI item and viewed in a dedicated tab (called 'Process - Case'). As many cases as you want may be started in a GLPI item. You may limit this, see [[Plugin-configuration]] and [[Process-configuration]].
+### Case => is an running instance of a process. A case is embedded into a GLPI item and viewed in a dedicated tab (called 'Process - Case'). 
+* As many cases as you want may be started in a GLPI item. You may limit this, see [[Plugin-configuration]] and [[Process-configuration]].
 * A new case (for an active process) can be started at any time for a GLPI item.
 * At creation, status of the newly created case is 'DRAFT': when in this status, a case can be deleted by anybody.
 * Running status of a case is 'TO_DO': in this status, a case can only be 'CANCELLED' (or 'COMPLETED' when finished)
