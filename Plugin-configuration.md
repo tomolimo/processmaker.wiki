@@ -28,4 +28,4 @@
 13. This is used to prevent access to 'ProcessMaker' tabs in GLPI items when you need to upgrade the plugin for example.
 
 ### ProcessMaker server information
-14. Will show you PM server information.
+14. Will show PM server information.
