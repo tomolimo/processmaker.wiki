@@ -51,10 +51,10 @@ Variables are used to send information to a case.
 |**GLPI_ITEM_SOLVED_TASK_ENDDATE**: to set the end date|WO|7|date|3, 9,14|
 |**GLPI_ITEM_SOLVED_TASK_SETINFO**: to set the state to INFORMATION (this will change type of task from TODO to INFORMATION)|WO|7|0 or 1|3, 14|
 ||||||
-|***Variables that can be used to create follow-ups***|||||
-|**GLPI_TICKET_FOLLOWUP_CONTENT**: follow-up description|WO|7|string|3, 12|
-|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**: follow-up private flag|WO|7|0 or 1|3, 12|
-|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**: follow-up requesttypes_id|WO|7|number|3, 12|
+|***Variables that can be used to create follow-ups***||||17|
+|**GLPI_ITEM_FOLLOWUP_CONTENT**: follow-up description|WO|7|string|3, 12, 17|
+|**GLPI_ITEM_FOLLOWUP_IS_PRIVATE**: follow-up private flag|WO|7|0 or 1|3, 12, 17|
+|**GLPI_ITEM_FOLLOWUP_REQUESTTYPES_ID**: follow-up requesttypes_id|WO|7|number|3, 12, 17|
 ||||||
 |***Variables that can be used to add a solution to item***|||||
 |**GLPI_ITEM_SET_SOLUTION_TEMPLATE_ID**: ID of solution template|WO|7|number|3, 7, 13|
@@ -100,6 +100,7 @@ or
 14. Since release 3.3.3
 15. Since release 3.3.5
 16. Since release 3.4.9
+17. Since release 3.6.3 (for GLPI 9.4), these case variables are replaced by GLPI_ITEM_... instead of GLPI_TICKET_..., due to the fact that since GLPI 9.4, follow-ups can be added to Ticket, Change or Problem.
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
@@ -109,8 +110,8 @@ or
 ### Deprecated variables 
 These variables are deprecated, and will be deleted in the future. They are all superseded by other variables that have names more representative.
 
-|Deprecated variable|Superseded by variable|
-|-|-|
+|Deprecated variable|Superseded by variable|Since version|
+|-|-|-|
 |**GLPI_TICKET_ID**|**GLPI_ITEM_ID**|
 |**GLPI_TICKET_REQUESTER_GLPI_ID**|**GLPI_ITEM_REQUESTER_GLPI_ID**|
 |**GLPI_TICKET_REQUESTER_PM_ID**|**GLPI_ITEM_REQUESTER_PM_ID**|
@@ -124,4 +125,8 @@ These variables are deprecated, and will be deleted in the future. They are all 
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**|**GLPI_ITEM_TASK_GROUP**|
 |**GLPI_ITEM_INITIAL_DUE_DATE**|**GLPI_ITEM_DUE_DATE**|
 |**GLPI_TICKET_GLOBAL_VALIDATION**|**GLPI_ITEM_GLOBAL_VALIDATION**|
+|**GLPI_TICKET_FOLLOWUP_CONTENT**|**GLPI_ITEM_FOLLOWUP_CONTENT**|GLPI 9.4, plugin 3.6.3|
+|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**|**GLPI_ITEM_FOLLOWUP_IS_PRIVATE**|GLPI 9.4, plugin 3.6.3|
+|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**|**GLPI_ITEM_FOLLOWUP_REQUESTTYPES_ID**|GLPI 9.4, plugin 3.6.3|
+
 
