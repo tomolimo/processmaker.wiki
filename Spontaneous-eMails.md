@@ -15,8 +15,8 @@ Here is an example of a portion of code (to be used in a trigger):
 ```
 
 This portion of code will permit to send 4 emails:
-1. one email to tom@tom.com using notification id 267
-1. three emails: one to GLPI user with id 937, one to GLPI user with id 240, and one to tom@tom.com
+* one email to tom@tom.com using notification id 267
+* three emails: one to GLPI user with id 937, one to GLPI user with id 240, and one to tom@tom.com
 
 Note: when sending an email, the plugin will use the notification template matching the user's language defined in the user settings. If not available, it will use the default notification template translation. This schema is the default GLPI behavior. Of course, if the notification has to be done to an email address (and not a GLPI user, in our example to tom@tom.com) the plugin will use the default GLPI language.
 
