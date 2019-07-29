@@ -15,7 +15,7 @@ Variables are used to send information to a case.
 |**GLPI_URL**: URL of the GLPI web application|RO|1, 2|string|5|
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1|
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1||
-|**GLPI_SEND_EMAIL**: To inform GLPI that an email must be sent. Contains a JSON string which defines data for the notification to be used|WO|3|string|3, 18|
+|**GLPI_SEND_EMAIL**: A JSON string which defines data for sending emails|WO|3|string|3, 18|
 ||||||
 |***General item variables***|||||
 |**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2|
