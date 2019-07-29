@@ -14,6 +14,8 @@ Don't forget to synchronize the tasks (see [[Tutorial 1]] to know how to synchro
 
 Don't forget to activate this process (see [[Tutorial 1]] to know how to activate a process into GLPI).
 
+Let's imagine that we would like to send a specific notification to the Credit Card Application Manager (the big boss who approves or rejects credit card applications 😄). In the process this person has a task to do (approval or rejection), and we would like him to get an email with a maximum information about the running case. The task is currently called "Application Evaluation". Let's go GLPI notification menu:
+
 
 
 
