@@ -5,8 +5,8 @@ These case variables can be used anywhere where variables can be used (Dynaforms
 ### Variables in processes
 Variables are used to send information to a case. 
 * Some of them are read-only (noted below _RO_ in **Dir.** column): a process can only read information from them. If it writes new values in them, it will have no effect in GLPI, and more than that the plugin may change the values if they have been changed in GLPI.
-* Some of them are read-write (noted below _RW_ in **Dir.** column): a process can read them and write to them: the plugin sends information from GLPI, and use them to get information back to GLPI.
-* Some of them are write-only (noted below _WO_ in **Dir.** column). The plugin will use them to get information into GLPI.
+* Some of them are read-write (noted below _RW_ in **Dir.** column): a process can read them and write to them: the plugin sends information from GLPI, and use them to get information back to GLPI (and potentially do some actions).
+* Some of them are write-only (noted below _WO_ in **Dir.** column). The plugin will use them to get information into GLPI (and potentially do some actions).
 
 |Variable Name & Description|Dir.|[Event codes](#event-codes)|Values|[Notes](#notes)|
 |-|-|-|-|-|
@@ -15,6 +15,7 @@ Variables are used to send information to a case.
 |**GLPI_URL**: URL of the GLPI web application|RO|1, 2|string|5|
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1|
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1||
+|**GLPI_SEND_EMAIL**: To inform GLPI that an email must be sent. Contains the ID of the notification to be used|WO|3|number|3, 18|
 ||||||
 |***General item variables***|||||
 |**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2|
@@ -101,6 +102,7 @@ or
 15. Since release 3.3.5
 16. Since release 3.4.9
 17. Since release 3.6.3 (for GLPI 9.4), these case variables are replacing GLPI_TICKET_..., due to the fact that since GLPI 9.4, follow-ups can be added to Ticket, Change or Problem.
+18. Since release 3.4.12
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
