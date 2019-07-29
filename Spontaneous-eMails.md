@@ -1,5 +1,5 @@
 ## How to use this feature
-Using the GLPI_SEND_EMAIL case variable anywhere in a process, will trigger an email (or several emails) at the next case derivation (case going from one task to another one)
+Using the GLPI_SEND_EMAIL case variable (see: [[Case Variables]]) anywhere in a process, will trigger an email (or several emails) at the next case derivation (case going from one task to another one)
 
 This case variable must contains a JSON string that is the representation of an array which defines a list of notification id that are going to be used as email templates and for each notification id, a list of recipients who are going to receive the emails.
 
