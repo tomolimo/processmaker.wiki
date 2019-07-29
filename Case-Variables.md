@@ -15,7 +15,7 @@ Variables are used to send information to a case.
 |**GLPI_URL**: URL of the GLPI web application|RO|1, 2|string|5|
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1|
 |**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1||
-|**GLPI_SEND_EMAIL**: A JSON string which defines data for sending emails|WO|3|string|3, 18|
+|**GLPI_SEND_EMAIL**: A JSON string which defines data for sending emails|WO|3|string|3, 18, 19|
 ||||||
 |***General item variables***|||||
 |**GLPI_ITEM_TYPE**: Type of the item that hosts the case|RO|1, 2|string|2|
@@ -103,6 +103,7 @@ or
 16. Since release 3.4.9
 17. Since release 3.6.3 (for GLPI 9.4), these case variables are replacing GLPI_TICKET_..., due to the fact that since GLPI 9.4, follow-ups can be added to Ticket, Change or Problem.
 18. Since release 3.4.12
+19. See [[Spontaneous eMails]]
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
