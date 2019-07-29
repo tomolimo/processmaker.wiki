@@ -110,8 +110,8 @@ or
 ### Deprecated variables 
 These variables are deprecated, and will be deleted in the future. They are all superseded by other variables that have names more representative.
 
-|Deprecated variable|Superseded by variable|Since|
-|-|-|-|
+|Deprecated variable|Superseded by variable|
+|-|-|
 |**GLPI_TICKET_ID**|**GLPI_ITEM_ID**|
 |**GLPI_TICKET_REQUESTER_GLPI_ID**|**GLPI_ITEM_REQUESTER_GLPI_ID**|
 |**GLPI_TICKET_REQUESTER_PM_ID**|**GLPI_ITEM_REQUESTER_PM_ID**|
@@ -125,8 +125,8 @@ These variables are deprecated, and will be deleted in the future. They are all 
 |**GLPI_NEXT_GROUP_TO_BE_ASSIGNED**|**GLPI_ITEM_TASK_GROUP**|
 |**GLPI_ITEM_INITIAL_DUE_DATE**|**GLPI_ITEM_DUE_DATE**|
 |**GLPI_TICKET_GLOBAL_VALIDATION**|**GLPI_ITEM_GLOBAL_VALIDATION**|
-|**GLPI_TICKET_FOLLOWUP_CONTENT**|**GLPI_ITEM_FOLLOWUP_CONTENT**|3.6.3|
-|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**|**GLPI_ITEM_FOLLOWUP_IS_PRIVATE**|3.6.3|
-|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**|**GLPI_ITEM_FOLLOWUP_REQUESTTYPES_ID**|3.6.3|
+|**GLPI_TICKET_FOLLOWUP_CONTENT**|**GLPI_ITEM_FOLLOWUP_CONTENT**|
+|**GLPI_TICKET_FOLLOWUP_IS_PRIVATE**|**GLPI_ITEM_FOLLOWUP_IS_PRIVATE**|
+|**GLPI_TICKET_FOLLOWUP_REQUESTTYPES_ID**|**GLPI_ITEM_FOLLOWUP_REQUESTTYPES_ID**|
 
 
