@@ -100,7 +100,7 @@ or
 14. Since release 3.3.3
 15. Since release 3.3.5
 16. Since release 3.4.9
-17. Since release 3.6.3 (for GLPI 9.4), these case variables are replaced by GLPI_ITEM_... instead of GLPI_TICKET_..., due to the fact that since GLPI 9.4, follow-ups can be added to Ticket, Change or Problem.
+17. Since release 3.6.3 (for GLPI 9.4), these case variables are replacing GLPI_TICKET_..., due to the fact that since GLPI 9.4, follow-ups can be added to Ticket, Change or Problem.
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
