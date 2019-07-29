@@ -4,8 +4,8 @@ Using the GLPI_SEND_EMAIL case variable anywhere in a process, will trigger an e
 This case variable must contains a JSON string that is the representation of an array which defines a list of notification id that are going to be used as email templates and for each notification id, a list of recipients who are going to receive the emails.
 
 ## GLPI_SEND_EMAIL usage
-To give an example of the case variable:
-Here is a portion of code that can be used in a trigger:
+To give an example of the case variable usage:
+Here is an example of a portion of code (to be used in a trigger):
 
 ```
 @@GLPI_SEND_EMAIL = json_encode([
