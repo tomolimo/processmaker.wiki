@@ -10,7 +10,7 @@ Here is an example of a portion of code (to be used in a trigger):
 ```
 @@GLPI_SEND_EMAIL = json_encode([
 	['notifications_id' => 267, 'recipients' => 'tom@tom.com'], 
-	['notifications_id' => 268, 'recipients' => [937, 240, 'tom@tom.com']], 
+	['notifications_id' => 268, 'recipients' => [937, 240, 'tom@tom.com']]
 	]);
 ```
 
