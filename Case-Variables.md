@@ -30,7 +30,7 @@ Variables are used to send information to a case.
 |**GLPI_ITEM_PRIORITY**: Item priority field|RO|1, 4|1 to 5||
 |**GLPI_ITEM_GLOBAL_VALIDATION**: Item global validation field|RO|1, 4|1 to 4|4|
 |**GLPI_ITEM_TITLE**: Item title field (= *`name`* in database)|RW|1|string|3|
-|**GLPI_ITEM_DESCRIPTION**: Item description (=content) field|RO|1|string||
+|**GLPI_ITEM_DESCRIPTION**: Item description (= *`content`* in database) field|RO|1|string||
 |**GLPI_SATISFACTION_QUALITY**: Satisfaction survey|RO|5|0 to 5||
 ||||||
 |***Item actors***|||||
