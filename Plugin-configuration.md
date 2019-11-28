@@ -3,7 +3,11 @@
 
 ### PM server setup
 
-1. Set server URL. Note that it **must** have a root domain in common with GLPI server URL. See below, GLPI URL definition. In our case PM and GLPI have the acme.com root domain in common. If 'None!' appear, then you **must** fix this before next steps of configuration. Note that if you want to use `https` for GLPI URL, then you **MUST** use `https` for PM server URL, otherwise your browser will prevent loading of iframes that are using `http` when main frame is using `https`.
+1. Set server URL. Note that it **must** have a root domain in common with GLPI server URL. See below, GLPI URL definition. In our case PM and GLPI have the acme.com root domain in common. If 'None!' appear, then you **must** fix this before next steps of configuration.    
+
+Notes:
+* If you want to use `https` for GLPI URL, then you **must** use `https` for PM server URL, otherwise your browser will prevent loading of iframes that are using `http` when main frame is using `https`.
+* The URL used to start GLPI in your browser must be the one used in the configuration, otherwise, the common domain between PM server URL and GLPI URL may be wrong, and dynaforms in cases may be hidden.
 
 [[images/2017-05-09 14_47_52-GLPI - Setup.png]]
 
