@@ -1,4 +1,4 @@
-This plugin is dedicated to provide a process management linked to tickets. This goal is achieved using a customized ProcessMaker server (<https://github.com/tomolimo/processmaker-server>). ProcessMaker will provide Process design and Workflow execution.
+This plugin is dedicated to provide a process management linked to tickets, changes and problems. This goal is achieved using a customized ProcessMaker server (<https://github.com/tomolimo/processmaker-server>). ProcessMaker will provide Process design and Workflow execution.
 This plugin is the glue between GLPI and ProcessMaker.
 
 ### Please note that this plugin must be used with the release of ProcessMaker server we are providing, and not with the one provided by the ProcessMaker Community, as we have done some customizations to it to be able to work with GLPI.
