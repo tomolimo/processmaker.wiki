@@ -69,7 +69,7 @@ Variables are used to send information to a case.
 3. At any time during case execution.
 4. At any update of the GLPI item.
 5. At satisfaction survey update.
-6. The plugin will assigned to next task the GLPI group matching the ProcessMaker GUID.
+6. The plugin will assign to next task the GLPI group matching the ProcessMaker GUID.
 7. When a PM task is done. And before the next one
 8. Set right after save of first case task, when case is started via simplified interface (since release 3.1.6).
 
