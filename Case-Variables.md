@@ -14,7 +14,7 @@ Variables are used to send information to a case.
 |***General variables***|||||
 |**GLPI_URL**: URL of the GLPI web application|RO|1, 2|string|5|
 |**GLPI_ITEM_CAN_BE_SOLVED**: To inform GLPI that item can be solved, even if case is still TO_DO|WO|1, 2, 3|0 or 1|1|
-|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified interface|RO|2|1||
+|**GLPI_SELFSERVICE_CREATED**: Flag which exists only when case has been started via simplified (self-service) interface|RO|2|1||
 |**GLPI_SEND_EMAIL**: A JSON string which defines data for sending emails|WO|3|string|3, 18, 19|
 ||||||
 |***General item variables***|||||
