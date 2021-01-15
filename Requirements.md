@@ -1,6 +1,7 @@
-## Needed PHP module
+## Needed PHP modules
 
-**'intl'**: doc: http://php.net/manual/en/book.intl.php
+**intl**: doc: https://www.php.net/manual/en/book.intl  
+**soap**: doc: https://www.php.net/manual/en/book.soap
 
 ***
 
