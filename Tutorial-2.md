@@ -11,7 +11,7 @@ Let's say that we would like to start a case from 'Tutorial 2' process for a cat
 1. Input new title 'Tutorial 2'
 1. Create a new dynaform, name it 'Sum-up form', and open it
 1. Add a web control 'H1 title', and set label 'Request sum-up'
-1. Add a 'T textarea' web control, and create variable 'UserRequestSumUp' (this name MUST be respected), set display mode to view.
+1. Add a 'Textarea' web control, and create variable 'UserRequestSumUp' (this name MUST be respected), set display mode to view.
 [[images/tutorial2-textarea display mode.png]]
 1. Add a submit button with the special id 'btnGLPISendRequest' (this id MUST be respected), and set label 'Send Request'.
 [[images/tutorial2-sum-up form.png]]
