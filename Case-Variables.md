@@ -111,7 +111,7 @@ or
 22. Since release 4.1.0
 
 ### General notes:
-1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
+1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx, but kept when there is no equivalent variable for Change or Problem. 
 1. plugin maintains both user's IDs, as a PM process knows only the PM user's UID, and GLPI knows only the GLPI user's ID. 
 1. a case can run without these variables!
 
