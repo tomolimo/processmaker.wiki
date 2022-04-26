@@ -29,6 +29,7 @@ Variables are used to send information to a case.
 |**GLPI_ITEM_URGENCY**: Item urgency field|RO|1, 4|1 to 5||
 |**GLPI_ITEM_IMPACT**: Item impact field|RO|1, 4|1 to 5||
 |**GLPI_ITEM_PRIORITY**: Item priority field|RO|1, 4|1 to 5||
+|**GLPI_TICKET_REQUESTTYPES_ID**: Ticket request source|RW|1, 4, 7|number|22|
 |**GLPI_ITEM_GLOBAL_VALIDATION**: Item global validation field|RO|1, 4|1 to 4|4|
 |**GLPI_ITEM_TITLE**: Item title field (= *`name`* in database)|RW|1|string|3|
 |**GLPI_ITEM_DESCRIPTION**: Item description (= *`content`* in database) field|RO|1|string||
@@ -107,6 +108,7 @@ or
 19. See [[Spontaneous eMails]]
 20. See [[Prevent reassignment]]
 21. Since release 3.4.25
+22. Since release 4.1.0
 
 ### General notes:
 1. variables with TICKET in their names will be replaced in a near future (next release?) by ITEM to be more generic. Example: GLPI_TICKET_xxxx, will be replaced by GLPI_ITEM_xxxx 
