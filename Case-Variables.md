@@ -44,8 +44,8 @@ Variables are used to send information to a case.
 |***Variables that can be used to modify next task***|||||
 |**GLPI_ITEM_TASK_CONTENT**: to set description|WO|7|string|3|
 |**GLPI_ITEM_TASK_STARTDATE**: to set the start date|WO|7|date|3, 9|
-|**GLPI_ITEM_TASK_ENDDATE**: to set end date|WO|7|date|3, 9|
-|<a name="glpi_item_task_reminder"></a>**GLPI_ITEM_TASK_REMINDER**: to set a reminder|WO|7|number|3, 10, 16|
+|**GLPI_ITEM_TASK_ENDDATE**: to set end date|WO|7|date|3, 9|<a name="glpi_item_task_reminder"></a>
+|**GLPI_ITEM_TASK_REMINDER**: to set a reminder|WO|7|number|3, 10, 16|
 |**GLPI_ITEM_TASK _GROUP**: ProcessMaker group GUID to be assigned|WO|7|string|3, 6, 16|
 ||||||
 |***Variables that can be used to modify current solved task***|||||
